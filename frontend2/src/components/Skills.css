@@ -76,13 +76,7 @@
 
 /* Regular tag: colored icon */
 .skill-tag .skill-icon {
-  opacity: 0.8;
-}
-
-/* Primary tag: white icon on blue bg */
-.skill-tag--primary .skill-icon {
-  filter: brightness(0) invert(1);
-  opacity: 1;
+  opacity: 0.85;
 }
 
 .skill-tag:hover {
