@@ -1,12 +1,12 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { ScrollTrigger } from 'gsap/ScrollTrigger'; // registered in App.js — imported here for .refresh() only
 import './About.css';
 
 
 const STATS = [
   { label: 'Years at EY', value: 2, suffix: '+' },
-  { label: 'Years coding', value: 5, suffix: '+' },
+  { label: 'Years in AI', value: 5, suffix: '+' },
   { label: 'Projects shipped', value: 10, suffix: '+' },
 ];
 
@@ -121,16 +121,16 @@ export default function About() {
           </p>
           <div className="about-orgs">
             <div className="about-org">
-              <img src={`${process.env.PUBLIC_URL}/images/icons/ey.svg`} alt="Ernst &amp; Young" className="about-org-logo" />
+              <span className="about-org-mark about-org-mark--ey">EY</span>
               <span className="about-org-name">Ernst &amp; Young</span>
             </div>
             <div className="about-org">
-              <img src={`${process.env.PUBLIC_URL}/images/icons/um_clean.svg`} alt="Universiti Malaya" className="about-org-logo" />
+              <span className="about-org-mark about-org-mark--um">UM</span>
               <span className="about-org-name">Universiti Malaya</span>
             </div>
             <div className="about-org">
-              <img src={`${process.env.PUBLIC_URL}/images/icons/apu_clean.svg`} alt="Asia Pacific University" className="about-org-logo" />
-              <span className="about-org-name">Asia Pacific Univ.</span>
+              <span className="about-org-mark about-org-mark--apu">APU</span>
+              <span className="about-org-name">Asia Pacific University</span>
             </div>
           </div>
         </div>

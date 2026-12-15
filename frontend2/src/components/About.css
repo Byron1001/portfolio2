@@ -151,7 +151,7 @@
 .about-orgs {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.25rem;
   margin-top: 3.5rem;
 }
 
@@ -161,12 +161,21 @@
   gap: 1rem;
 }
 
-.about-org-logo {
-  height: 36px;
-  width: auto;
-  object-fit: contain;
+.about-org-mark {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.7rem;
+  border-radius: 3px;
   flex-shrink: 0;
+  min-width: 3rem;
+  text-align: center;
 }
+
+.about-org-mark--ey  { background: #FFE600; color: #161d23; }
+.about-org-mark--um  { background: #003580; color: #fff; }
+.about-org-mark--apu { background: #D63E2A; color: #fff; }
 
 .about-org-name {
   font-family: var(--font-sans);

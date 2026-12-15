@@ -273,6 +273,10 @@ export default function Projects() {
   const rowRefs = useRef([]);
 
   useEffect(() => {
+    rowRefs.current = [];
+  }, [tab]);
+
+  useEffect(() => {
     const rows = rowRefs.current.filter(Boolean);
     if (!rows.length) return;
 
@@ -400,9 +404,15 @@ export default function Projects() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      {project.badge === 'IEEE 2026' || project.badge === 'IEEE Published' || project.category === 'research'
-                        ? '→ View Paper / Repo ↗'
-                        : '→ View on GitHub'}
+                      {project.link.includes('doi.org') || project.link.includes('ieee')
+                        ? '→ View Paper ↗'
+                        : project.link.includes('huggingface')
+                        ? '→ View on HuggingFace ↗'
+                        : project.link === 'https://github.com/Byron1001'
+                        ? '→ GitHub Profile ↗'
+                        : project.link.includes('github.com')
+                        ? '→ View on GitHub'
+                        : '→ View Project ↗'}
                     </a>
                     {project.liveUrl && (
                       <a

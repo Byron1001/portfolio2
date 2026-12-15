@@ -65,7 +65,7 @@ const EXPERIENCES = [
   },
   {
     id: 'um',
-    icon: I + 'um_official.png',
+    icon: I + 'um_clean.svg',
     iconBg: '#003580',
     role: 'Master of Artificial Intelligence (In Progress)',
     company: 'Universiti Malaya (UM)',
@@ -82,7 +82,7 @@ const EXPERIENCES = [
   },
   {
     id: 'apu',
-    icon: I + 'apu.svg',
+    icon: I + 'apu_clean.svg',
     iconBg: '#D63E2A',
     role: 'BSc (Hons) Data Science',
     company: 'Asia Pacific University (APU)',

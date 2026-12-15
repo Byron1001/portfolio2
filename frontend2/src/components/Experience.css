@@ -74,14 +74,6 @@
 }
 
 /* Header row */
-.exp-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  margin-bottom: 2.5rem;
-}
-
 .exp-number {
   font-family: var(--font-sans);
   font-size: clamp(4rem, 8vw, 10rem);

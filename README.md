@@ -1,13 +1,25 @@
-# portfolio2
+# Byron Neaw Aik Ka — Portfolio
 
-Personal portfolio website built with React and Bootstrap.
+Personal portfolio site for Byron Neaw Aik Ka, AI Engineer at Ernst & Young Malaysia.
 
-🌐 **Live site:** https://byron1001.github.io/portfolio2
+**Live:** https://byron1001.github.io/portfolio2/
 
-## Run locally
+## Stack
+
+React 19 · GSAP 3 + ScrollTrigger · Custom CSS · GitHub Pages
+
+## Local dev
 
 ```bash
-./run.sh
+cd frontend2
+npm install
+npm start          # http://localhost:3000
 ```
 
-Then open http://localhost:3000
+## Build & deploy
+
+```bash
+npm run build      # outputs to frontend2/build/
+```
+
+Pushes to `main` auto-deploy via GitHub Actions (`.github/workflows/deploy.yml`).

@@ -1,2 +1,9 @@
 node_modules/
 .DS_Store
+
+# Playwright session files
+.playwright-mcp/
+/*.png
+/*.jpg
+# macOS
+**/.DS_Store
