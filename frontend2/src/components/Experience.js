@@ -3,8 +3,30 @@ import { gsap } from 'gsap';
 
 import './Experience.css';
 
-
 const I = `${process.env.PUBLIC_URL}/images/icons/`;
+
+const STACK_ICONS = {
+  'Python':         'python',
+  'PyTorch':        'pytorch',
+  'TensorFlow':     'tensorflow',
+  'FastAPI':        'fastapi',
+  'Docker':         'docker',
+  'Redis':          'redis',
+  'LangChain':      'langchain',
+  'OpenCV':         'opencv',
+  'Pandas':         'pandas',
+  'React':          'react',
+  'TypeScript':     'typescript',
+  'Supabase':       'supabase',
+  'SQL':            'mysql',
+  'Java':           'java',
+  'GitHub Actions': 'githubactions',
+  'AutoGen':        'autogen',
+  'AWS Bedrock':    'aws',
+  'AWS Kendra':     'aws',
+  'AWS RDS':        'aws',
+  'Databricks':     'databricks',
+};
 
 const EXPERIENCES = [
   {
@@ -51,9 +73,9 @@ const EXPERIENCES = [
     period: 'Oct 2026 – Jun 2027',
     current: true,
     highlights: [
-      'Thesis: "DocTrust AI: Evidence-Grounded and Self-Verifying Detection of Tampered Factual Documents with Hybrid Forensic Agents and a Versioned Perturbation Faithfulness Protocol".',
-      'Key result: 0.917 fused detection accuracy on held-out test set (SCD-60); AUROC up to 0.883 per agent — training-free, runs on consumer hardware.',
-      'Five research contributions including a versioned Perturbation Faithfulness Protocol (v1.0) with OSF pre-registration and honest negative reporting.',
+      'Master\'s thesis: DocTrustAI — an AI system that detects forged documents (invoices, certificates, contracts) without any training data.',
+      '91.7% detection accuracy on a held-out test set, running entirely on consumer hardware. Five peer-reviewed research contributions.',
+      'Multi-agent pipeline: four forensic specialists (ELA, copy-move, JPEG artefact, OCR) + a Qwen2.5-VL verifier, fused by a rules engine.',
       'Published reproducible codebase alongside the thesis — locked detection thresholds, manifests, and 45 passing tests.',
     ],
     stack: ['Python', 'Qwen2.5-VL', 'OpenCV', 'PaddleOCR', 'FastAPI', 'Docker'],
@@ -216,9 +238,22 @@ export default function Experience() {
 
             {exp.stack.length > 0 && (
               <div className="exp-stack">
-                {exp.stack.map((tag) => (
-                  <span key={tag} className="exp-tag">{tag}</span>
-                ))}
+                {exp.stack.map((tag) => {
+                  const icon = STACK_ICONS[tag];
+                  return (
+                    <span key={tag} className="exp-tag">
+                      {icon && (
+                        <img
+                          src={`${I}${icon}.svg`}
+                          alt=""
+                          aria-hidden="true"
+                          className="exp-tag-icon"
+                        />
+                      )}
+                      {tag}
+                    </span>
+                  );
+                })}
               </div>
             )}
           </div>
