@@ -6,11 +6,10 @@ const NAV_LINKS = [
   { label: 'Work',     href: '#experience' },
   { label: 'Skills',   href: '#skills'     },
   { label: 'Projects', href: '#projects'   },
-  { label: 'Process',  href: '#process'    },
   { label: 'Contact',  href: '#contact'    },
 ];
 
-const SECTION_IDS = ['about', 'experience', 'skills', 'projects', 'process', 'proposal', 'contact'];
+const SECTION_IDS = ['about', 'experience', 'skills', 'projects', 'contact'];
 
 export default function Navbar() {
   const [scrolled,       setScrolled]       = useState(false);
@@ -128,7 +127,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="#proposal"
+              href="#contact"
               className="navbar__overlay-cta"
               onClick={close}
               tabIndex={menuOpen ? 0 : -1}
