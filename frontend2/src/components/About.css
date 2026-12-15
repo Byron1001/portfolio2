@@ -36,6 +36,8 @@
 .about-photo-wrap {
   width: 100%;
   max-width: 100%;
+  max-height: 480px;
+  overflow: hidden;
   padding: 3px;
   border-radius: 1rem;
   background: rgba(0, 0, 0, 0.02);
@@ -52,9 +54,10 @@
 
 .about-photo-wrap img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  height: 480px;
+  aspect-ratio: unset;
   object-fit: cover;
-  object-position: top;
+  object-position: top center;
   border-radius: calc(1rem - 3px);
   display: block;
   transition: transform 0.45s cubic-bezier(0.32, 0.72, 0, 1);
