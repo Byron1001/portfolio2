@@ -32,24 +32,46 @@ function App() {
     };
   }, []);
 
-  /* ── Section header reveal observer ──────────────────── */
+  /* ── Section header GSAP reveal ──────────────────────── */
   useEffect(() => {
-    const headers = document.querySelectorAll(
-      '.section-header, .exp-header, .projects-header'
-    );
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
+    const ctx = gsap.context(() => {
+      document.querySelectorAll(
+        '.section-header, .exp-header, .projects-header'
+      ).forEach((header) => {
+        const num   = header.querySelector('.section-index, .exp-number, .projects-index');
+        const label = header.querySelector('.section-label, .exp-title, .projects-title');
+
+        if (num)   gsap.set(num,   { opacity: 0, x: -20 });
+        if (label) gsap.set(label, { clipPath: 'inset(0 100% 0 0)' });
+
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: header,
+            start:   'top 82%',
+            once:    true,
+          },
         });
-      },
-      { threshold: 0.25 }
-    );
-    headers.forEach((h) => observer.observe(h));
-    return () => observer.disconnect();
+
+        if (num) {
+          tl.to(num, {
+            opacity:  0.12,
+            x:        0,
+            duration: 0.65,
+            ease:     'power2.out',
+          });
+        }
+
+        if (label) {
+          tl.to(label, {
+            clipPath: 'inset(0 0% 0 0)',
+            duration: 1,
+            ease:     'power3.out',
+          }, num ? '-=0.45' : 0);
+        }
+      });
+    });
+
+    return () => ctx.revert();
   }, []);
 
   return (
