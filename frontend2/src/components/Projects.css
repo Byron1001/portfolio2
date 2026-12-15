@@ -193,6 +193,13 @@
   flex-shrink: 0;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
 .project-link {
   min-height: 44px;
   display: inline-flex;
@@ -202,8 +209,13 @@
   color: var(--accent);
   letter-spacing: 0.04em;
   transition: opacity 0.3s cubic-bezier(0.32,0.72,0,1);
-  display: inline-block;
 }
+
+.project-link--doi {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .project-link:hover { opacity: 0.65; }
 
 .project-image-wrap {

@@ -70,7 +70,7 @@ export default function Stats() {
 
   return (
     <section className="stats-section" id="stats" ref={sectionRef} aria-label="Key metrics">
-      <p className="stats-eyebrow">By the numbers</p>
+      <p className="stats-eyebrow">The numbers speak.</p>
       <div className="stats-container">
         <div className="stats-grid">
           {STATS.map((stat, i) => (

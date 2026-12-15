@@ -42,12 +42,12 @@ function App() {
         const label = header.querySelector('.section-label, .exp-title, .projects-title');
 
         if (num)   gsap.set(num,   { opacity: 0, x: -20 });
-        if (label) gsap.set(label, { clipPath: 'inset(0 100% 0 0)' });
+        if (label) gsap.set(label, { opacity: 0, y: 16 });
 
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: header,
-            start:   'top 82%',
+            start:   'top 95%',
             once:    true,
           },
         });
@@ -63,15 +63,19 @@ function App() {
 
         if (label) {
           tl.to(label, {
-            clipPath: 'inset(0 0% 0 0)',
-            duration: 1,
+            opacity:  1,
+            y:        0,
+            duration: 0.75,
             ease:     'power3.out',
           }, num ? '-=0.45' : 0);
         }
       });
     });
 
-    return () => ctx.revert();
+    // Refresh after Hero pin adds its extra scroll height
+    const t = setTimeout(() => ScrollTrigger.refresh(), 400);
+
+    return () => { clearTimeout(t); ctx.revert(); };
   }, []);
 
   return (

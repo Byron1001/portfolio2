@@ -49,8 +49,8 @@ const EXPERIENCES = [
   },
   {
     id: 'apac',
-    icon: I + 'apac_club.svg',
-    iconBg: '#0052FF',
+    icon: I + 'apac_logo.webp',
+    iconBg: 'transparent',
     role: 'Head of Department',
     company: 'Asia Pacific Analytics Club, APU',
     team: 'Public Relations & Marketing',
@@ -65,7 +65,7 @@ const EXPERIENCES = [
   },
   {
     id: 'um',
-    icon: I + 'um_clean.svg',
+    icon: I + 'um_logo.webp',
     iconBg: '#003580',
     role: 'Master of Artificial Intelligence (In Progress)',
     company: 'Universiti Malaya (UM)',
@@ -82,7 +82,7 @@ const EXPERIENCES = [
   },
   {
     id: 'apu',
-    icon: I + 'apu_clean.svg',
+    icon: I + 'apu_logo.webp',
     iconBg: '#D63E2A',
     role: 'BSc (Hons) Data Science',
     company: 'Asia Pacific University (APU)',
@@ -174,7 +174,7 @@ export default function Experience() {
     <section className="experience" ref={sectionRef} id="experience">
       <div className="exp-header">
         <span className="exp-number">02</span>
-        <h2 className="exp-title">Track Record</h2>
+        <h2 className="exp-title">Experience</h2>
       </div>
 
       <div className="exp-timeline">
@@ -197,7 +197,7 @@ export default function Experience() {
             <div className="exp-company-row">
               {exp.icon && (
                 <span
-                  className="exp-company-icon"
+                  className={`exp-company-icon${exp.id !== 'ey' ? ' exp-company-icon--lg' : ''}`}
                   style={{ background: exp.iconBg || 'transparent' }}
                 >
                   <img src={exp.icon} alt="" aria-hidden="true" />

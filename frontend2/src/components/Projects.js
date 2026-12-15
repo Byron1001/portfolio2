@@ -30,166 +30,205 @@ const TABS = [
 ];
 
 const PROJECTS = [
+  // ── Research & Publication ──────────────────────────────────────
   {
     id: '01',
     category: 'research',
     name: 'DocTrustAI',
     year: '2025–2026',
     description:
-      "Detects if a document — invoice, certificate, or contract — has been tampered with. Uses AI image analysis to flag forgeries automatically, training-free.",
+      'Detects if a document — invoice, certificate, or contract — has been tampered with. Uses AI image analysis to flag forgeries automatically, training-free. Master\'s thesis at Universiti Malaya.',
     metric: '91.7% detection',
-    tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
-    link: 'https://github.com/Byron1001',
+    tags: ['Python', 'FastAPI', 'Docker', 'OpenCV'],
+    link: 'https://github.com/Byron1001/DocTrustAI',
+    doi: null,
+    liveUrl: null,
     image: `${process.env.PUBLIC_URL}/images/projects/doctrust-slide.png`,
-    badge: 'Master\'s Thesis',
+    badge: "Master's Thesis",
   },
   {
     id: '02',
     category: 'research',
+    name: 'Sign Language Recognition & Translation',
+    year: '2025',
+    description:
+      'Built a real-time bimodal sign language recognition and translation system — combining hand gesture and facial expression AI to translate sign language into text. Published at IEEE ASYU 2025.',
+    metric: 'IEEE ASYU 2025',
+    tags: ['Python', 'PyTorch', 'OpenCV'],
+    link: 'https://github.com/Byron1001',
+    doi: 'https://doi.org/10.1109/ASYU67174.2025.11208332',
+    liveUrl: null,
+    image: null,
+    badge: 'IEEE 2025',
+  },
+  {
+    id: '03',
+    category: 'research',
+    name: 'Anti-Poaching AI · iOS App + IEEE Paper',
+    year: '2026',
+    description:
+      'Built a real-time iOS app that detects potential poachers from wildlife camera footage. Benchmarked 4 AI detection models (YOLOv8, RT-DETR, EfficientDet, MobileNet) — published as "Comparative Evaluation of Deep Learning Models for Wildlife Detection Toward Sustainable Anti-Poaching Surveillance" at IEEE iCoMET 2026.',
+    metric: 'IEEE iCoMET 2026',
+    tags: ['Swift', 'CoreML', 'YOLOv8', 'PyTorch', 'iOS'],
+    link: 'https://github.com/Byron1001/AI-techniques',
+    doi: 'https://doi.org/10.1109/iCoMET69771.2026.11591850',
+    liveUrl: null,
+    image: null,
+    badge: 'IEEE 2026',
+  },
+  {
+    id: '03',
+    category: 'research',
     name: 'Depression NLP Dataset',
     year: '2022',
     description:
-      'Published a mental health dataset used in AI research. The depression detection model built from it achieves 95.6% accuracy and has been cited in 4 academic papers.',
+      'Published a mental health NLP dataset on HuggingFace used in AI research. The depression detection model achieves 95.6% accuracy and has been cited in 4 academic papers.',
     metric: 'Cited in 4 papers',
-    tags: ['HuggingFace', 'NLP', 'Text Classification', 'PyTorch'],
+    tags: ['HuggingFace', 'PyTorch'],
     link: 'https://huggingface.co/ziq/depression_tweet',
+    doi: null,
+    liveUrl: null,
     image: null,
     badge: 'Published',
   },
   {
-    id: '03',
+    id: '04',
     category: 'research',
     name: 'RSNA Abdominal Trauma Detection',
     year: '2023',
     description:
       'Competed in a Kaggle medical imaging challenge. Published a dataset of 70,000 CT scan images for abdominal trauma detection, used by other researchers worldwide.',
     metric: '70k medical images',
-    tags: ['PyTorch', 'Medical Imaging', 'Segmentation', 'Kaggle'],
+    tags: ['PyTorch', 'Kaggle'],
     link: 'https://huggingface.co/datasets/ziq/RSNA-ATD2023',
+    doi: null,
+    liveUrl: null,
     image: null,
-    badge: 'Competition',
+    badge: 'Published',
   },
   {
-    id: '04',
+    id: '05',
+    category: 'research',
+    name: 'PMC-VQA',
+    year: '2023',
+    description:
+      'Built an AI that answers questions about medical images — trained on 227,000 image-and-question pairs from published clinical research papers.',
+    metric: '227k training pairs',
+    tags: ['PyTorch', 'HuggingFace'],
+    link: 'https://github.com/Byron1001/PMC-VQA',
+    doi: null,
+    liveUrl: null,
+    image: null,
+    badge: 'Research',
+  },
+  {
+    id: '06',
+    category: 'research',
+    name: 'Brain MRI Explainable AI',
+    year: '2026',
+    description:
+      'Built an AI system that classifies brain tumours from MRI scans and explains WHY it made each decision using SHAP and LIME, so doctors can verify and trust the result.',
+    metric: 'XAI · Medical AI',
+    tags: ['Python', 'Scikit-learn'],
+    link: 'https://github.com/Byron1001',
+    doi: null,
+    liveUrl: null,
+    image: null,
+    badge: 'Research',
+  },
+
+  // ── Experience ──────────────────────────────────────────────────
+  {
+    id: '07',
     category: 'experience',
     name: 'DietHub-NLP',
     year: '2024',
     description:
       'A nutrition app that reads any recipe URL and predicts the sugar levels of ingredients — using AI that runs entirely in the browser, no server needed.',
-    metric: 'Runs in browser',
-    tags: ['HuggingFace', 'ONNX', 'Next.js', 'FastAPI', 'SHAP'],
+    metric: 'Live · ingbetic.vercel.app',
+    tags: ['HuggingFace', 'Next.js', 'FastAPI'],
     link: 'https://github.com/aakorry/DietHub-NLP',
+    doi: null,
+    liveUrl: 'https://ingbetic.vercel.app',
     image: `${process.env.PUBLIC_URL}/images/projects/diethub.png`,
     badge: 'Full-Stack',
   },
   {
-    id: '05',
-    category: 'other',
-    name: 'UHI Index · EY Challenge',
-    year: '2025',
-    description:
-      'Used satellite imagery to predict urban heat across New York City — 99.7% accurate. Finished top-3 in Malaysia in the EY Open Science Data Challenge.',
-    metric: 'Top 3 · Malaysia',
-    tags: ['Python', 'Scikit-learn', 'Satellite Data', 'GIS'],
-    link: 'https://github.com/Byron1001',
-    image: `${process.env.PUBLIC_URL}/images/projects/eyodc26.png`,
-    badge: 'Competition',
-  },
-  {
-    id: '06',
-    category: 'research',
-    name: 'AI Object Detection Benchmark',
-    year: '2024',
-    description:
-      'Tested four different AI vision models to detect poachers and wildlife in a national park camera system. Includes a real iOS app that labels detected people in live camera feeds.',
-    metric: 'iOS app · live detection',
-    tags: ['PyTorch', 'YOLOv8', 'RT-DETR', 'FastAPI', 'Swift'],
-    link: 'https://github.com/Byron1001',
-    image: null,
-    badge: 'Research',
-  },
-  {
-    id: '07',
-    category: 'research',
-    name: 'PMC-VQA',
-    year: '2023',
-    description:
-      'Built an AI that can answer questions about medical images — trained on 227,000 image-and-question pairs from published clinical research.',
-    metric: '227k training pairs',
-    tags: ['PyTorch', 'DeepSpeed', 'HuggingFace', 'PMC-LLaMA'],
-    link: 'https://github.com/Byron1001',
-    image: null,
-    badge: 'Research',
-  },
-  {
     id: '08',
-    category: 'other',
-    name: 'UM Datathon · Financial ML',
-    year: '2024',
-    description:
-      'Built algorithmic trading strategies for a university competition, testing 20+ approaches including LSTM neural networks and statistical models on real financial data.',
-    metric: 'Competition entry',
-    tags: ['Python', 'LSTM', 'Prophet', 'ARIMA', 'Pandas'],
-    link: 'https://github.com/Byron1001',
-    image: `${process.env.PUBLIC_URL}/images/projects/datathon-slide.png`,
-    badge: 'Competition',
-  },
-  {
-    id: '09',
-    category: 'experience',
-    name: 'NextShore',
-    year: '2024',
-    description:
-      'Built the full website and AI analysis tools for NextShore — a consulting company that helps Chinese businesses expand into Malaysia. Live at nextshore.my.',
-    metric: 'Live · nextshore.my',
-    tags: ['React', 'TypeScript', 'FastAPI', 'Supabase', 'Gemini'],
-    link: 'https://nextshore.my',
-    liveUrl: 'https://nextshore.my',
-    image: `${process.env.PUBLIC_URL}/images/projects/nextshore.png`,
-    badge: 'Live',
-  },
-  {
-    id: '10',
     category: 'experience',
     name: 'Double Brain Creative',
     year: '2025',
     description:
       'Built a client website for a Malaysian event management company. The client can update their own content in 30 seconds — no developer needed. Zero monthly cost.',
     metric: 'Live · Client project',
-    tags: ['Astro', 'Sanity CMS', 'Vercel', 'TypeScript'],
+    tags: ['TypeScript'],
     link: 'https://byron1001.github.io/firm-demo/',
+    doi: null,
     liveUrl: 'https://byron1001.github.io/firm-demo/',
     image: null,
     badge: 'Live',
   },
-
   {
-    id: '11',
+    id: '09',
     category: 'experience',
     name: 'reFood',
     year: '2024',
     description:
       'A mobile app connecting KL restaurants with customers buying surplus food at half-price — reducing food waste while helping restaurants earn from leftovers. Fully live.',
     metric: 'Live mobile app',
-    tags: ['Vanilla JS', 'Mobile App', 'Offline-ready'],
+    tags: ['React'],
     link: 'https://byron1001.github.io/reFood/',
+    doi: null,
     liveUrl: 'https://byron1001.github.io/reFood/',
     image: `${process.env.PUBLIC_URL}/images/projects/refood.png`,
     badge: 'Live',
   },
   {
-    id: '12',
+    id: '10',
     category: 'experience',
     name: 'doof.',
     year: '2024',
     description:
       'Marketing website for a food-tech startup that connects restaurants with customers via surplus food deals.',
     metric: 'Live · Startup',
-    tags: ['Next.js', 'TypeScript', 'GSAP', 'Lenis'],
+    tags: ['Next.js', 'TypeScript'],
     link: 'https://byron1001.github.io/doof/',
+    doi: null,
     liveUrl: 'https://byron1001.github.io/doof/',
     image: `${process.env.PUBLIC_URL}/images/projects/doof.png`,
     badge: 'Live',
+  },
+
+  // ── Other ───────────────────────────────────────────────────────
+  {
+    id: '11',
+    category: 'other',
+    name: 'UHI Index · EY Open Science Challenge',
+    year: '2025',
+    description:
+      'Used satellite imagery to predict urban heat across New York City — 99.7% accurate. Finished Top 3 in Malaysia in the EY Open Science Data Challenge.',
+    metric: 'Top 3 · Malaysia',
+    tags: ['Python', 'Scikit-learn'],
+    link: 'https://github.com/Byron1001/uhi_index',
+    doi: null,
+    liveUrl: null,
+    image: `${process.env.PUBLIC_URL}/images/projects/eyodc26.png`,
+    badge: 'Competition',
+  },
+  {
+    id: '12',
+    category: 'other',
+    name: 'UM Datathon · Financial ML',
+    year: '2024',
+    description:
+      'Built algorithmic trading strategies for a university competition, testing 20+ approaches including LSTM neural networks and statistical models on real financial data.',
+    metric: 'Competition entry',
+    tags: ['Python', 'Pandas'],
+    link: 'https://github.com/Byron1001/um-datathon',
+    doi: null,
+    liveUrl: null,
+    image: `${process.env.PUBLIC_URL}/images/projects/datathon-slide.png`,
+    badge: 'Competition',
   },
   {
     id: '13',
@@ -198,9 +237,11 @@ const PROJECTS = [
     year: '2026',
     description:
       "Competed in Mastercard's national challenge. Designed a Gen Z banking product to grow a bank from 80,000 to 500,000 users, and built a working demo app.",
-    metric: 'Competition',
-    tags: ['Next.js', 'TypeScript', 'Strategy', 'FinTech', 'Mastercard'],
+    metric: 'National competition',
+    tags: ['Next.js', 'TypeScript'],
     link: 'https://github.com/Byron1001',
+    doi: null,
+    liveUrl: null,
     image: null,
     badge: 'Competition',
   },
@@ -210,38 +251,14 @@ const PROJECTS = [
     name: 'EY AI & Data Challenge 2026',
     year: '2026',
     description:
-      'Competed in an EY global data science challenge. Used satellite imagery to predict water quality in South African rivers using three different environmental measurements.',
+      'Competed in an EY global data science challenge. Used satellite imagery to predict water quality in South African rivers using 3 different environmental measurements.',
     metric: 'Global competition',
-    tags: ['Python', 'Random Forest', 'Satellite Data', 'GIS', 'Planetary Computer'],
+    tags: ['Python', 'Scikit-learn'],
     link: 'https://github.com/Byron1001',
+    doi: null,
+    liveUrl: null,
     image: `${process.env.PUBLIC_URL}/images/projects/eyodc26.png`,
     badge: 'Competition',
-  },
-  {
-    id: '15',
-    category: 'research',
-    name: 'Anti-Poaching iOS App + Research Paper',
-    year: '2024',
-    description:
-      'Built a real-time iOS app that uses AI to detect potential poachers from wildlife camera footage. Also published a research paper comparing four different AI detection models.',
-    metric: 'iOS app · Research',
-    tags: ['Swift', 'CoreML', 'YOLOv8', 'iOS', 'PyTorch'],
-    link: 'https://doi.org/10.1109/iCoMET69771.2026.11591850',
-    image: null,
-    badge: 'IEEE 2026',
-  },
-  {
-    id: '16',
-    category: 'research',
-    name: 'Brain MRI Explainable AI',
-    year: '2026',
-    description:
-      "Built an AI system that classifies brain tumours from MRI scans — and explains WHY it made each decision, so doctors can verify and trust the result.",
-    metric: 'XAI · Medical AI',
-    tags: ['Python', 'SHAP', 'LIME', 'XGBoost', 'Medical Imaging'],
-    link: 'https://github.com/Byron1001',
-    image: null,
-    badge: 'Research',
   },
 ];
 
@@ -281,9 +298,7 @@ export default function Projects() {
     if (!rows.length) return;
 
     const ctx = gsap.context(() => {
-      // Set visible immediately — no stagger entrance for long lists
-      gsap.set(rows, { opacity: 1, y: 0, filter: 'blur(0px)' });
-      // Subtle fade-in for first 6 only
+      gsap.set(rows, { opacity: 1, y: 0 });
       gsap.fromTo(
         rows.slice(0, 6),
         { opacity: 0, y: 8 },
@@ -337,7 +352,7 @@ export default function Projects() {
       <div className="projects-list">
         {visible.map((project, i) => {
           const isOpen = openId === project.id;
-          const badgeKey = project.badge.toLowerCase().replace(/[\s-]+/g, '');
+          const badgeKey = project.badge.toLowerCase().replace(/[\s']+/g, '');
 
           return (
             <div
@@ -358,17 +373,13 @@ export default function Projects() {
                   <span className={`project-badge badge--${badgeKey}`}>
                     {project.badge}
                   </span>
-                  <span
-                    className={`project-metric${project.badge === 'Live' ? ' metric--live' : ''}`}
-                  >
+                  <span className={`project-metric${project.badge === 'Live' ? ' metric--live' : ''}`}>
                     {project.metric}
                   </span>
                 </div>
 
                 <span className="project-year">{project.year}</span>
-                <ChevronIcon
-                  className={`project-chevron${isOpen ? ' is-open' : ''}`}
-                />
+                <ChevronIcon className={`project-chevron${isOpen ? ' is-open' : ''}`} />
               </button>
 
               <div
@@ -398,33 +409,24 @@ export default function Projects() {
                         );
                       })}
                     </div>
-                    <a
-                      href={project.link}
-                      className="project-link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {project.link.includes('doi.org') || project.link.includes('ieee')
-                        ? '→ View Paper ↗'
-                        : project.link.includes('huggingface')
-                        ? '→ View on HuggingFace ↗'
-                        : project.link === 'https://github.com/Byron1001'
-                        ? '→ GitHub Profile ↗'
-                        : project.link.includes('github.com')
-                        ? '→ View on GitHub'
-                        : '→ View Project ↗'}
-                    </a>
-                    {project.liveUrl && (
-                      <a
-                        href={project.liveUrl}
-                        className="project-link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{ marginLeft: '1.5rem' }}
-                      >
-                        → View Live ↗
+
+                    <div className="project-links">
+                      {project.doi && (
+                        <a href={project.doi} className="project-link project-link--doi" target="_blank" rel="noopener noreferrer">
+                          → DOI · View Paper ↗
+                        </a>
+                      )}
+                      <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
+                        {project.link.includes('huggingface')
+                          ? '→ View on HuggingFace ↗'
+                          : '→ View on GitHub ↗'}
                       </a>
-                    )}
+                      {project.liveUrl && (
+                        <a href={project.liveUrl} className="project-link" target="_blank" rel="noopener noreferrer">
+                          → View Live ↗
+                        </a>
+                      )}
+                    </div>
                   </div>
 
                   {project.image && (

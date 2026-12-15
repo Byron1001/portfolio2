@@ -11,19 +11,19 @@ export default function Contact() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.fromTo(headingRef.current,
-        { clipPath: 'inset(0 100% 0 0)' },
-        { clipPath: 'inset(0 0% 0 0)', duration: 1, ease: 'power3.out',
-          scrollTrigger: { trigger: headingRef.current, start: 'top 85%', once: true } }
+        { opacity: 0, y: 16 },
+        { opacity: 1, y: 0, duration: 0.75, ease: 'power3.out',
+          scrollTrigger: { trigger: headingRef.current, start: 'top 95%', once: true } }
       );
       gsap.fromTo(leftRef.current,
         { opacity: 0, y: 24 },
         { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out',
-          scrollTrigger: { trigger: leftRef.current, start: 'top 82%', once: true } }
+          scrollTrigger: { trigger: leftRef.current, start: 'top 95%', once: true } }
       );
       gsap.fromTo(rightRef.current,
         { opacity: 0, y: 24 },
         { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', delay: 0.15,
-          scrollTrigger: { trigger: rightRef.current, start: 'top 82%', once: true } }
+          scrollTrigger: { trigger: rightRef.current, start: 'top 95%', once: true } }
       );
     }, sectionRef);
     return () => ctx.revert();

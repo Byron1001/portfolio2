@@ -88,12 +88,11 @@ export default function Skills() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.from('.skills-intro', {
-        clipPath: 'inset(0 100% 0 0)',
-        duration: 0.65,
-        ease: 'power3.out',
-        scrollTrigger: { trigger: '.skills-intro', start: 'top 85%' },
-      });
+      gsap.fromTo('.skills-intro',
+        { opacity: 0, y: 12 },
+        { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out',
+          scrollTrigger: { trigger: '.skills-intro', start: 'top 95%', once: true } }
+      );
 
       // Scrub each card in as it enters the viewport
       const cards = skillsRef.current?.querySelectorAll('.skill-card');
