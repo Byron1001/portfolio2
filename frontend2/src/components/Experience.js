@@ -152,7 +152,7 @@ export default function Experience() {
     <section className="experience" ref={sectionRef} id="experience">
       <div className="exp-header">
         <span className="exp-number">02</span>
-        <h2 className="exp-title">Experience</h2>
+        <h2 className="exp-title">Track Record</h2>
       </div>
 
       <div className="exp-timeline">

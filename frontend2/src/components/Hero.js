@@ -5,9 +5,9 @@ import './Hero.css';
 
 // ── Role cycling data ──────────────────────────────────────────────────────
 const ROLES = [
-  'AI Engineer · Ernst & Young Malaysia',
-  'Full-Stack & ML Engineer',
-  'LLM Systems · Automation · Cloud',
+  'AI Engineer · Ernst & Young',
+  'Master\'s Researcher · Universiti Malaya',
+  'Builder. Researcher. Consultant.',
 ];
 
 // ── Neural grid: nodes + edges ─────────────────────────────────────────────
@@ -228,9 +228,9 @@ export default function Hero() {
 
       // ── Scrollytelling: pin hero + chapter transitions ─────────────────
       const chapters = [
-        'AI Engineer · Ernst & Young Malaysia',
-        'Researcher · Universiti Malaya',
-        'Available for Projects · KL, Malaysia',
+        'AI Engineer · Ernst & Young',
+        'Master\'s Researcher · Universiti Malaya',
+        'Available · Kuala Lumpur',
       ];
 
       const storyTl = gsap.timeline({
@@ -300,7 +300,7 @@ export default function Hero() {
 
       {/* ── Top-right mono label ── */}
       <span className="hero-label" ref={labelRef}>
-        Open to freelance projects&nbsp;·&nbsp;KL, Malaysia
+        Available&nbsp;·&nbsp;Kuala Lumpur
       </span>
 
       {/* ── Full-width horizontal rule at ~38% height ── */}
@@ -316,7 +316,7 @@ export default function Hero() {
         <span className="hero-role" ref={roleRef}>{ROLES[0]}</span>
 
         <p className="hero-tagline" ref={taglineRef}>
-          I turn messy processes into software that actually works.
+          Enterprise AI. Published research. Live products.
         </p>
 
         <div className="hero-ctas" ref={ctasRef}>

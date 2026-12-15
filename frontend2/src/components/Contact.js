@@ -36,7 +36,7 @@ export default function Contact() {
         {/* Label */}
         <div className="contact-label">
           <span className="contact-num">05</span>
-          <span className="contact-label-text">Contact</span>
+          <span className="contact-label-text">Let's Talk</span>
           <span className="contact-status">
             <span className="contact-status-dot" aria-hidden="true" />
             Available for projects
@@ -55,8 +55,8 @@ export default function Contact() {
           {/* Left — context */}
           <div className="contact-left" ref={leftRef}>
             <p className="contact-desc">
-              I'm currently open to freelance and consulting projects —
-              AI systems, full-stack builds, and anything that ships.
+              Open to freelance and consulting projects — enterprise AI,
+              applied research, and full-stack builds.
               Based in Kuala Lumpur. Usually respond within 24 hours.
             </p>
 

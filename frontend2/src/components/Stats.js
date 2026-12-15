@@ -6,7 +6,7 @@ import './Stats.css';
 const STATS = [
   {
     value: 5,
-    label: 'Years coding',
+    label: 'Years in AI',
     context: 'Python, ML/AI, full-stack development since 2019',
     prefix: '',
     suffix: '+',
@@ -29,11 +29,11 @@ const STATS = [
     decimals: 0,
   },
   {
-    value: 22,
-    label: 'Million downloads',
-    context: 'HuggingFace models & datasets — cited in 6+ papers',
+    value: 6,
+    label: 'Papers citing work',
+    context: 'Academic citations — NLP datasets used in published research',
     prefix: '',
-    suffix: 'M+',
+    suffix: '+',
     decimals: 0,
   },
 ];
@@ -84,7 +84,7 @@ export default function Stats() {
 
   return (
     <section className="stats-section" id="stats" ref={sectionRef} aria-label="Key metrics">
-      <p className="stats-eyebrow">The work in numbers</p>
+      <p className="stats-eyebrow">By the numbers</p>
       <div className="stats-container">
         <div className="stats-grid">
           {STATS.map((stat, i) => (

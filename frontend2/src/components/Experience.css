@@ -120,6 +120,7 @@
 }
 
 .exp-company-icon {
+  background: transparent !important;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -224,3 +225,24 @@
     font-size: 0.92rem;
   }
 }
+
+/* Show more toggle button */
+.exp-toggle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+  cursor: pointer;
+  margin-top: 0.75rem;
+  opacity: 0.75;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.25rem;
+  background: none;
+  border: none;
+  transition: opacity 0.25s ease;
+}
+.exp-toggle:hover { opacity: 1; }
+
+/* Hide extra highlights on mobile until expanded */
+.exp-highlight-item--hidden { display: none; }

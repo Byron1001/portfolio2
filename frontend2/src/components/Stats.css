@@ -8,6 +8,7 @@
 .stats-eyebrow {
   font-family: var(--font-mono, monospace);
   font-size: 0.7rem;
+  font-weight: 600;
   color: rgba(237, 233, 224, 0.4);
   letter-spacing: 0.16em;
   text-transform: uppercase;

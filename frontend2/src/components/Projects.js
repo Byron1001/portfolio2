@@ -56,13 +56,13 @@ const PROJECTS = [
   {
     id: '05',
     name: 'UHI Index · EY Challenge',
-    year: '2024',
+    year: '2025',
     description:
-      'Used satellite photos to predict urban heat levels across New York City. The model was 99.7% accurate and placed top-20 globally in an EY data science competition.',
-    metric: 'Top-20 globally',
+      'Used satellite imagery to predict urban heat across New York City — 99.7% accurate. Finished top-3 in Malaysia in the EY Open Science Data Challenge.',
+    metric: 'Top 3 · Malaysia',
     tags: ['Python', 'Scikit-learn', 'Satellite Data', 'GIS'],
     link: 'https://github.com/Byron1001/uhi_index',
-    image: null,
+    image: `${process.env.PUBLIC_URL}/images/projects/eyodc26.png`,
     badge: 'Competition',
   },
   {
@@ -110,7 +110,8 @@ const PROJECTS = [
     metric: 'Live · nextshore.my',
     tags: ['React', 'TypeScript', 'FastAPI', 'Supabase', 'Gemini'],
     link: 'https://nextshore.my',
-    image: null,
+    liveUrl: 'https://nextshore.my',
+    image: `${process.env.PUBLIC_URL}/images/projects/nextshore.png`,
     badge: 'Live',
   },
   {
@@ -122,23 +123,13 @@ const PROJECTS = [
     metric: 'Live · Client project',
     tags: ['Astro', 'Sanity CMS', 'Vercel', 'TypeScript'],
     link: 'https://doublebraincreative.com',
+    liveUrl: 'https://doublebraincreative.com',
     image: null,
     badge: 'Live',
   },
+
   {
     id: '11',
-    name: 'claw-code',
-    year: '2026',
-    description:
-      'Rebuilt an AI coding assistant from scratch using Python and Rust. The project went viral on GitHub within hours of release.',
-    metric: 'Open source',
-    tags: ['Python', 'Rust', 'MCP', 'AI Agents', 'CLI'],
-    link: 'https://github.com/Byron1001/claw-code',
-    image: null,
-    badge: 'Open Source',
-  },
-  {
-    id: '12',
     name: 'reFood',
     year: '2024',
     description:
@@ -150,7 +141,7 @@ const PROJECTS = [
     badge: 'Live',
   },
   {
-    id: '13',
+    id: '12',
     name: 'doof.',
     year: '2024',
     description:
@@ -158,11 +149,12 @@ const PROJECTS = [
     metric: 'Live · Startup',
     tags: ['Next.js', 'TypeScript', 'GSAP', 'Lenis'],
     link: 'https://github.com/Byron1001/doof',
-    image: null,
+    liveUrl: 'https://byron1001.github.io/doof/',
+    image: `${process.env.PUBLIC_URL}/images/projects/doof.png`,
     badge: 'Live',
   },
   {
-    id: '14',
+    id: '13',
     name: 'Mastercard Future Advisors Challenge 2026',
     year: '2026',
     description:
@@ -174,7 +166,7 @@ const PROJECTS = [
     badge: 'Competition',
   },
   {
-    id: '15',
+    id: '14',
     name: 'EY AI & Data Challenge 2026',
     year: '2026',
     description:
@@ -186,7 +178,7 @@ const PROJECTS = [
     badge: 'Competition',
   },
   {
-    id: '16',
+    id: '15',
     name: 'Anti-Poaching iOS App + Research Paper',
     year: '2024',
     description:
@@ -198,7 +190,7 @@ const PROJECTS = [
     badge: 'Research',
   },
   {
-    id: '17',
+    id: '16',
     name: 'Brain MRI Explainable AI',
     year: '2026',
     description:
@@ -272,7 +264,7 @@ export default function Projects() {
     <section className="projects-section" id="projects" ref={sectionRef}>
       <header className="projects-header">
         <span className="projects-index">04</span>
-        <h2 className="projects-title">Selected Work</h2>
+        <h2 className="projects-title">Work</h2>
       </header>
 
       <div className="projects-list">

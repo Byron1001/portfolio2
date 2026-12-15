@@ -16,7 +16,8 @@
 .about-statement {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-size: clamp(1.9rem, 3.2vw, 3rem);
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1.25;
   position: sticky;
@@ -132,6 +133,14 @@
 .about-link:hover {
   color: var(--accent);
   transform: translateY(-1px);
+}
+
+.about-link--cv {
+  color: var(--accent);
+  font-weight: 500;
+}
+.about-link--cv:hover {
+  opacity: 0.8;
 }
 
 /* ── Mobile ─────────────────────────────────────────────── */

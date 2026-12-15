@@ -131,7 +131,7 @@ export default function Skills() {
     <section className="skills" id="skills" ref={skillsRef}>
       <div className="section-header">
         <span className="section-index">03</span>
-        <span className="section-label">Skills</span>
+        <span className="section-label">Stack</span>
       </div>
 
       <p className="skills-intro">

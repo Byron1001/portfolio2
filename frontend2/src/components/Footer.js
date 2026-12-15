@@ -33,7 +33,7 @@ export default function Footer() {
               <span className="footer-tagline-sub">Master's Researcher · Universiti Malaya</span>
             </p>
             <p className="footer-desc">
-              Building AI systems that make it to production.
+              Enterprise AI. Research-grade. Production-ready.
             </p>
           </div>
 

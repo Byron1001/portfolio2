@@ -59,12 +59,32 @@ body {
   font-family: var(--font-serif);
 }
 
-/* ─── Section header ─────────────────────────────────────────────── */
+/* ─── Section header — dramatic editorial style ──────────────────── */
 .section-header {
   display:         flex;
-  align-items:     baseline;
+  align-items:     flex-end;
   gap:             1rem;
-  margin-bottom:   3.5rem;
+  margin-bottom:   3rem;
+}
+
+.section-index {
+  font-family:    var(--font-sans);
+  font-size:      4rem;
+  font-weight:    800;
+  color:          rgba(0, 0, 0, 0.055);
+  letter-spacing: -0.06em;
+  line-height:    1;
+  flex-shrink:    0;
+  user-select:    none;
+}
+
+.section-label {
+  font-family:    var(--font-mono);
+  font-size:      0.65rem;
+  color:          var(--ink-faint);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom:  0.6rem;
 }
 
 .section-header__label {
