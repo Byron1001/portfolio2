@@ -77,7 +77,7 @@ const PROJECTS = [
     badge: 'IEEE 2026',
   },
   {
-    id: '03',
+    id: '04',
     category: 'research',
     name: 'Depression NLP Dataset',
     year: '2022',
@@ -425,7 +425,7 @@ export default function Projects() {
                 aria-expanded={isOpen}
                 aria-controls={`panel-${project.id}`}
               >
-                <span className="project-number">{project.id}</span>
+                <span className="project-number">{String(i + 1).padStart(2, '0')}</span>
                 <span className="project-name">{project.name}</span>
 
                 <div className="project-badges">
