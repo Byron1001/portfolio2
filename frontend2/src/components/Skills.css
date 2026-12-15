@@ -53,14 +53,36 @@
 }
 
 .skill-tag {
-  font-family: monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--ink-muted);
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--border);
   background: var(--bg);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   transition: border-color 0.4s cubic-bezier(0.32, 0.72, 0, 1),
               color 0.4s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.skill-icon {
+  width: 13px;
+  height: 13px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Regular tag: colored icon */
+.skill-tag .skill-icon {
+  opacity: 0.8;
+}
+
+/* Primary tag: white icon on blue bg */
+.skill-tag--primary .skill-icon {
+  filter: brightness(0) invert(1);
+  opacity: 1;
 }
 
 .skill-tag:hover {

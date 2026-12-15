@@ -36,7 +36,8 @@
 .navbar__inner {
   display: flex;
   align-items: center;
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   gap: 0;
 }
 
@@ -219,23 +220,31 @@
 }
 
 /* ─── Mobile breakpoint ──────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .navbar__links {
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Hide some nav links to prevent overflow */
+  .navbar__links li:nth-child(n+4) {
+    display: none;
+  }
+  .navbar__cta {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.9rem;
+  }
+}
+
 @media (max-width: 768px) {
   .navbar {
-    gap:             1rem;
-    padding:         0 1rem;
+    gap:     1rem;
+    padding: 0 1rem;
   }
-
-  .navbar__links {
-    display: none;
-  }
-
-  .navbar__cta {
-    display: none;
-  }
-
-  .navbar__hamburger {
-    display: flex;
-  }
+  .navbar__links { display: none; }
+  .navbar__cta   { display: none; }
+  .navbar__hamburger { display: flex; }
 }
 
 @media (max-width: 480px) {
