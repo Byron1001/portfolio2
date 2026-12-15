@@ -5,12 +5,38 @@ import './Stats.css';
 
 
 const STATS = [
-  { value: 0.997,  label: 'R² Score',       context: 'UHI prediction — EY Challenge top-20',      prefix: '',    suffix: '',  decimals: 3 },
-  { value: 0.883,  label: 'AUROC',           context: 'DocTrustAI document tampering detection',   prefix: '',    suffix: '',  decimals: 3 },
-  { value: 80,     label: 'Staff Hours',     context: 'Freed monthly with IK Compass (scenario)',  prefix: '',    suffix: '+', decimals: 0 },
-  { value: 7500,   label: 'Project Budget',  context: 'IK Compass fixed price vs RM 30k+ agency', prefix: 'RM ', suffix: '',  decimals: 0 },
-  { value: 227000, label: 'Training Pairs',  context: 'Medical VQA dataset — PMC-VQA SOTA',        prefix: '',    suffix: '+', decimals: 0 },
-  { value: 11,     label: 'Modules',         context: 'Phase 1 scope — IK Compass delivery',       prefix: '',    suffix: '',  decimals: 0 },
+  {
+    value: 5,
+    label: 'Years coding',
+    context: 'Python, ML/AI, full-stack development since 2019',
+    prefix: '',
+    suffix: '+',
+    decimals: 0,
+  },
+  {
+    value: 2,
+    label: 'Years at EY',
+    context: 'AI Engineer, Consulting AI & Data, Kuala Lumpur',
+    prefix: '',
+    suffix: '+',
+    decimals: 0,
+  },
+  {
+    value: 5,
+    label: 'Projects shipped',
+    context: 'AI research, full-stack apps, and live production systems',
+    prefix: '',
+    suffix: '+',
+    decimals: 0,
+  },
+  {
+    value: 15,
+    label: 'Technologies',
+    context: 'Across ML, LLM systems, cloud infrastructure, and backend',
+    prefix: '',
+    suffix: '+',
+    decimals: 0,
+  },
 ];
 
 function fmt(val, decimals) {
@@ -66,7 +92,7 @@ export default function Stats() {
 
   return (
     <section className="stats-section" id="stats" ref={sectionRef} aria-label="Key metrics">
-      <p className="stats-eyebrow">By the numbers</p>
+      <p className="stats-eyebrow">The work in numbers</p>
       <div className="stats-container">
         <div className="stats-grid">
           {STATS.map((stat, i) => (

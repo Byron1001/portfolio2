@@ -82,8 +82,8 @@ export default function Contact() {
 
         {/* ── Heading ── */}
         <h2 className="contact-heading" ref={headingRef}>
-          Let's build something<br />
-          <em>intelligent together.</em>
+          Interested in working together?<br />
+          <em>Let's have a conversation.</em>
         </h2>
 
         {/* ── Contact cards ── */}
@@ -102,7 +102,7 @@ export default function Contact() {
             <span className="contact-card__label">Email</span>
             <span className="contact-card__value">aikka1282002@gmail.com</span>
             <a className="contact-card__cta" href="mailto:aikka1282002@gmail.com">
-              Send a message →
+              Email me →
             </a>
           </div>
 
@@ -128,7 +128,7 @@ export default function Contact() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Start a chat →
+              WhatsApp me →
             </a>
           </div>
 
@@ -154,21 +154,10 @@ export default function Contact() {
           </a>
         </div>
 
-        {/* ── GitHub activity chart ── */}
-        <div className="contact-chart" ref={chartRef}>
-          <p className="contact-chart__label">GitHub Activity · Byron1001</p>
-          <img
-            src="https://ghchart.rshah.org/0052FF/Byron1001"
-            alt="GitHub contributions chart"
-            className="contact-chart__img"
-            loading="lazy"
-          />
-        </div>
-
         {/* ── Footer ── */}
         <footer className="contact-footer">
-          <span className="contact-footer__copy">© 2026 Byron Neaw Aik Ka</span>
-          <span className="contact-footer__loc">Kuala Lumpur, Malaysia</span>
+          <span className="contact-footer__copy">Byron Neaw Aik Ka · 2026</span>
+          <span className="contact-footer__loc">AI Engineer · EY Malaysia</span>
         </footer>
 
       </div>

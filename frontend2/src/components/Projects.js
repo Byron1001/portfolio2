@@ -10,7 +10,7 @@ const PROJECTS = [
     name: 'DocTrustAI',
     year: '2025',
     description:
-      'Multi-agent AI pipeline detecting document tampering via forensic signals (ELA, copy-move, DCT histogram) and VLM verification using Qwen2.5-VL-7B. Fusion rule combines forensic + VLM verdicts. AUROC up to 0.883 on individual agents.',
+      'Detects whether a document — invoice, certificate, or contract — has been tampered with. Uses forensic image analysis and an AI visual model to flag inconsistencies a human reviewer would miss. Accuracy: AUROC 0.883 on individual detection agents.',
     metric: 'AUROC 0.883',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
     link: 'https://github.com/Byron1001/DocTrustAI',
@@ -22,7 +22,7 @@ const PROJECTS = [
     name: 'DietHub-NLP',
     year: '2024',
     description:
-      'Edge-deployed NLP: fine-tuned DistilBERT for sugar estimation (regression loss 0.069), exported to ONNX int8 for client-side inference. Llama 2 7B via Ollama generates health explanations. XAI: SHAP, LIME, CAPTUM.',
+      'A nutrition app that reads recipe ingredients from any URL and predicts sugar levels using a custom-trained AI model that runs entirely in the browser — no server needed. A local language model then explains the health implications in plain English.',
     metric: 'Loss 0.069',
     tags: ['HuggingFace', 'ONNX', 'Next.js', 'FastAPI', 'SHAP'],
     link: 'https://github.com/Byron1001/DietHub-NLP',
@@ -34,7 +34,7 @@ const PROJECTS = [
     name: 'UHI Index · EY Challenge',
     year: '2024',
     description:
-      'Urban Heat Island prediction from Sentinel-2 & Landsat-8 satellite imagery. Extra Trees Regressor achieved R² ≈ 0.997 near-zero MSE. Top-20 finish in EY Open Science Data Challenge globally.',
+      'Predicted Urban Heat Island intensity across New York City from satellite imagery. The model explained 99.7% of variation in actual temperature readings (R² 0.997). Placed top-20 globally in the EY Open Science Data Challenge.',
     metric: 'R² 0.997',
     tags: ['Python', 'Scikit-learn', 'Satellite Data', 'GIS'],
     link: 'https://github.com/Byron1001/uhi_index',
@@ -46,7 +46,7 @@ const PROJECTS = [
     name: 'reFood',
     year: '2024',
     description:
-      'PWA connecting KL restaurants with surplus food buyers at half-price. Time-decay pricing, mystery bag flows, waitlist/FIFO logic, PDPA compliance. Deployed via GitHub Actions → GitHub Pages. Full product spec: 33 sections.',
+      'A mobile web app connecting KL restaurants with customers buying surplus food at half-price — reducing food waste while helping restaurants recover value. Fully live and deployed, with real-world pricing logic, waitlist management, and food safety compliance built in.',
     metric: 'Live PWA',
     tags: ['Vanilla JS', 'PWA', 'GitHub Actions', 'Service Worker'],
     link: 'https://github.com/Byron1001/reFood',
@@ -58,7 +58,7 @@ const PROJECTS = [
     name: 'PMC-VQA',
     year: '2023',
     description:
-      'Medical visual question answering: aligns vision encoder with LLaMA using 227k medical image–question pairs. MedVInT-TE and MedVInT-TD architectures trained with DeepSpeed ZeRO-2. SOTA on PMC-VQA and VQA-RAD benchmarks.',
+      'An AI system that answers questions about medical images — trained on 227,000 image-and-question pairs from published research. Implements two architecture variants and achieves state-of-the-art results on two standard medical AI benchmarks.',
     metric: 'SOTA Benchmarks',
     tags: ['PyTorch', 'DeepSpeed', 'HuggingFace', 'PMC-LLaMA'],
     link: 'https://github.com/Byron1001/PMC-VQA',

@@ -7,8 +7,6 @@ import Stats from './components/Stats';
 import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
-import Process from './components/Process';
-import Proposal from './components/Proposal';
 import Contact from './components/Contact';
 import './App.css';
 
@@ -25,8 +23,6 @@ function App() {
         <Experience />
         <Skills />
         <Projects />
-        <Process />
-        <Proposal />
         <Contact />
       </main>
     </div>

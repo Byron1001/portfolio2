@@ -6,9 +6,9 @@ import './Hero.css';
 
 // ── Role cycling data ──────────────────────────────────────────────────────
 const ROLES = [
-  'AI Engineer · EY Malaysia',
-  'Systems Builder · Full-Stack',
-  'LLM & ML Engineer',
+  'AI Engineer · Ernst & Young Malaysia',
+  'Full-Stack & ML Engineer',
+  'LLM Systems · Automation · Cloud',
 ];
 
 // ── Neural grid: nodes + edges ─────────────────────────────────────────────
@@ -269,7 +269,7 @@ export default function Hero() {
 
       {/* ── Top-right mono label ── */}
       <span className="hero-label" ref={labelRef}>
-        Available for projects&nbsp;·&nbsp;Dec 2026
+        Open to freelance projects&nbsp;·&nbsp;KL, Malaysia
       </span>
 
       {/* ── Full-width horizontal rule at ~38% height ── */}
@@ -285,12 +285,12 @@ export default function Hero() {
         <span className="hero-role" ref={roleRef}>{ROLES[0]}</span>
 
         <p className="hero-tagline" ref={taglineRef}>
-          I build systems that make it to production.
+          I turn messy processes into software that actually works.
         </p>
 
         <div className="hero-ctas" ref={ctasRef}>
-          <a href="#work"     className="btn-secondary">View Work ↓</a>
-          <a href="#proposal" className="btn-primary"  >Start a Project →</a>
+          <a href="#experience" className="btn-secondary">View Work ↓</a>
+          <a href="#contact"  className="btn-primary"  >Get in touch →</a>
         </div>
       </div>
 

@@ -5,9 +5,9 @@ import './About.css';
 
 
 const STATS = [
-  { value: 1, suffix: '+', label: 'Years at EY' },
-  { value: 5, suffix: '+', label: 'AI Projects Shipped' },
-  { value: 3, suffix: '+', label: 'AI Systems in Production' },
+  { label: 'Years at EY', value: 2, suffix: '+' },
+  { label: 'Years coding', value: 5, suffix: '+' },
+  { label: 'Projects shipped', value: 5, suffix: '+' },
 ];
 
 export default function About() {
@@ -116,7 +116,8 @@ export default function About() {
         {/* Left: sticky serif statement */}
         <div className="about-left">
           <p className="about-statement" ref={statementRef}>
-            Building intelligence that makes it to production.
+            2+ years shipping AI for Ernst &amp; Young.<br />
+            <em>5+ years building things end-to-end.</em>
           </p>
         </div>
 
@@ -148,16 +149,13 @@ export default function About() {
           </div>
 
           <p className="about-bio">
-            AI Engineer at Ernst &amp; Young Malaysia's Consulting, AI &amp; Data team.
-            I build multi-agent systems, LLM pipelines, and production ML applications
-            for enterprise clients. Previously led Public Relations at Asia Pacific
-            Analytics Club, APU.
+            AI Engineer at Ernst &amp; Young Malaysia (Consulting, AI &amp; Data) — 2+ years building AI products for enterprise clients. Also AI &amp; Market Research Lead at NextShore, a Malaysia–China expansion consulting firm. BSc in Artificial Intelligence from Asia Pacific University (APU), Kuala Lumpur. Previously led Public Relations for APU's Analytics Club, managing 20+ people across 4 departments.
           </p>
 
           <div className="about-tags">
-            <span className="tag tag--accent">AI Engineer · EY Malaysia</span>
-            <span className="tag">APU, Kuala Lumpur</span>
-            <span className="tag">Available for Projects</span>
+            <span className="tag tag--accent">AI Engineer · Ernst &amp; Young</span>
+            <span className="tag">AI Lead · NextShore</span>
+            <span className="tag">BSc AI · APU, KL</span>
           </div>
 
           <div className="about-links">
