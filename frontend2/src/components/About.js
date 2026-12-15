@@ -116,7 +116,7 @@ export default function About() {
         {/* Left: sticky serif statement */}
         <div className="about-left">
           <p className="about-statement" ref={statementRef}>
-            2+ years shipping AI for Ernst &amp; Young.<br />
+            AI Engineer at EY · Master's at UM.<br />
             <em>5+ years building things end-to-end.</em>
           </p>
         </div>
@@ -154,8 +154,9 @@ export default function About() {
 
           <div className="about-tags">
             <span className="tag tag--accent">AI Engineer · Ernst &amp; Young</span>
+            <span className="tag">MAI · Universiti Malaya</span>
             <span className="tag">AI Lead · NextShore</span>
-            <span className="tag">BSc AI · APU, KL</span>
+            <span className="tag">BSc AI · APU</span>
           </div>
 
           <div className="about-links">

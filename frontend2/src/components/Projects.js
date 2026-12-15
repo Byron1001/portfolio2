@@ -10,7 +10,7 @@ const PROJECTS = [
     name: 'DocTrustAI',
     year: '2025',
     description:
-      'Detects whether a document — invoice, certificate, or contract — has been tampered with. Uses forensic image analysis and an AI visual model to flag inconsistencies a human reviewer would miss. Accuracy: AUROC 0.883 on individual detection agents.',
+      "Master's thesis research at Universiti Malaya. Detects whether a document has been tampered with — using forensic image analysis (error levels, copy-move, JPEG artifacts) and a 7B visual AI model. Fused accuracy 0.917 on held-out test; AUROC up to 0.883 per agent. Training-free, runs on consumer hardware.",
     metric: 'AUROC 0.883',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
     link: 'https://github.com/Byron1001/DocTrustAI',

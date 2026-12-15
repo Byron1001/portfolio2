@@ -50,6 +50,21 @@ const EXPERIENCES = [
     stack: ['Python', 'AI Analysis', 'Market Research'],
   },
   {
+    id: 'um',
+    role: 'Master of Artificial Intelligence (In Progress)',
+    company: 'Universiti Malaya (UM)',
+    team: 'Faculty of Computer Science & Information Technology',
+    period: 'Oct 2026 – Jun 2027',
+    current: true,
+    highlights: [
+      'Thesis: "DocTrust AI: Evidence-Grounded and Self-Verifying Detection of Tampered Factual Documents with Hybrid Forensic Agents and a Versioned Perturbation Faithfulness Protocol".',
+      'Key result: 0.917 fused detection accuracy on held-out test set (SCD-60); AUROC up to 0.883 per agent — training-free, runs on consumer hardware.',
+      'Five research contributions including a versioned Perturbation Faithfulness Protocol (v1.0) with OSF pre-registration and honest negative reporting.',
+      'Code, locked thresholds, manifests, and 45 passing tests released alongside the report.',
+    ],
+    stack: ['Python', 'Qwen2.5-VL', 'OpenCV', 'PaddleOCR', 'FastAPI', 'Docker'],
+  },
+  {
     id: 'apu',
     role: 'BSc (Hons) Artificial Intelligence',
     company: 'Asia Pacific University (APU)',
