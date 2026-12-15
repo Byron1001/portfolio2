@@ -9,7 +9,7 @@
   display: grid;
   grid-template-columns: 42fr 58fr;
   gap: 5rem;
-  align-items: start;
+  align-items: center;
 }
 
 /* Left column — sticky statement */
@@ -20,9 +20,6 @@
   letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1.25;
-  position: sticky;
-  top: 7rem;
-  isolation: isolate; /* Safari z-index stacking fix */
 }
 
 /* Right column */

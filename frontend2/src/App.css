@@ -62,7 +62,7 @@ body {
 /* ─── Section header — dramatic editorial style ──────────────────── */
 .section-header {
   display:         flex;
-  align-items:     flex-end;
+  align-items:     center;
   gap:             0.6rem;
   margin-bottom:   3rem;
 }
