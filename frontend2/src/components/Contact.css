@@ -11,7 +11,7 @@
 /* contact-label replaced by global .section-header */
 
 .contact-header {
-  align-items: flex-end;
+  align-items: center;
   flex-wrap: wrap;
   gap: 0.6rem;
   margin-bottom: 3rem;
@@ -69,7 +69,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6rem;
-  align-items: start;
+  align-items: center;
 }
 
 /* Left col */

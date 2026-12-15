@@ -77,6 +77,9 @@
 .about-stat {
   background: var(--bg);
   padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .about-stat__num {
@@ -86,6 +89,7 @@
   letter-spacing: -0.04em;
   line-height: 1;
   margin-bottom: 0.3rem;
+  display: block;
 }
 
 .about-stat__label {
@@ -94,6 +98,7 @@
   color: var(--ink-faint);
   text-transform: uppercase;
   letter-spacing: 0.08em;
+  display: block;
 }
 
 /* Bio text */

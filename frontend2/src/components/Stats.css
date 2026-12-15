@@ -25,6 +25,9 @@
 .stat-item {
   background: #0D0D0D;
   padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   transition: background 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
