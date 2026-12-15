@@ -170,9 +170,10 @@ const PROJECTS = [
     year: '2024',
     description:
       'A mobile app connecting KL restaurants with customers buying surplus food at half-price — reducing food waste while helping restaurants earn from leftovers. Fully live.',
-    metric: 'Live PWA',
-    tags: ['Vanilla JS', 'PWA', 'GitHub Actions', 'Service Worker'],
-    link: 'https://github.com/Byron1001/reFood',
+    metric: 'Live mobile app',
+    tags: ['Vanilla JS', 'Mobile App', 'Offline-ready'],
+    link: 'https://byron1001.github.io/reFood/',
+    liveUrl: 'https://byron1001.github.io/reFood/',
     image: `${process.env.PUBLIC_URL}/images/projects/refood.png`,
     badge: 'Live',
   },
