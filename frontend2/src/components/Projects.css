@@ -218,6 +218,25 @@
 
 .project-link:hover { opacity: 0.65; }
 
+.projects-rg-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+  padding: 0.65rem 1.25rem;
+  border-radius: 9999px;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.projects-rg-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 .project-image-wrap {
   width: 100%;
   margin-top: 1.5rem;
