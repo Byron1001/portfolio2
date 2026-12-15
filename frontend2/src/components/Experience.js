@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
 import './Experience.css';
 
 
@@ -43,7 +43,7 @@ const EXPERIENCES = [
   },
   {
     id: 'um',
-    icon: I + 'um.svg',
+    icon: I + 'um_official.png',
     iconBg: '#003580',
     role: 'Master of Artificial Intelligence (In Progress)',
     company: 'Universiti Malaya (UM)',
@@ -60,7 +60,7 @@ const EXPERIENCES = [
   },
   {
     id: 'apu',
-    icon: I + 'apu_simple.svg',
+    icon: I + 'apu.svg',
     iconBg: '#D63E2A',
     role: 'BSc (Hons) Artificial Intelligence',
     company: 'Asia Pacific University (APU)',

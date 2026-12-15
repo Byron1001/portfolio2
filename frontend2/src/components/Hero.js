@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Hero.css';
 
 
@@ -254,7 +253,9 @@ export default function Hero() {
 
     return () => {
       clearInterval(intervalId);
-      if (roleRef.current) gsap.killTweensOf(roleRef.current);
+      // eslint-disable-next-line react-hooks/exhaustive-deps
+      const roleEl = roleRef.current;
+      if (roleEl) gsap.killTweensOf(roleEl);
       ctx.revert();
     };
   }, []);

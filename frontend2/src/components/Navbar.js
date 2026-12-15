@@ -68,12 +68,12 @@ export default function Navbar() {
       >
         <div className="navbar__inner">
           {/* Logo */}
-          <a href="#" className="navbar__logo" aria-label="Byron Neaw — home">
+          <a href="#home" className="navbar__logo" aria-label="Byron Neaw — home">
             BN
           </a>
 
           {/* Desktop links — absolutely centred */}
-          <ul className="navbar__links" role="list">
+          <ul className="navbar__links" >
             {NAV_LINKS.map(({ label, href }) => (
               <li key={href}>
                 <a
@@ -113,7 +113,7 @@ export default function Navbar() {
         aria-label="Navigation menu"
         aria-hidden={!menuOpen}
       >
-        <ul className="navbar__overlay-links" role="list">
+        <ul className="navbar__overlay-links" >
           {NAV_LINKS.map(({ label, href }) => (
             <li key={href}>
               <a
