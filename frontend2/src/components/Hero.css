@@ -208,8 +208,8 @@
 /* ─── Mobile ─────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
   .hero {
-    padding:        0 5vw 5rem;
-    justify-content: flex-end;
+    padding:         5rem 5vw 3rem;
+    justify-content: center;
   }
 
   /* Grid bleeds through faintly as texture */

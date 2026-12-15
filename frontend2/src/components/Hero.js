@@ -185,12 +185,12 @@ export default function Hero() {
       gsap.set(scrollRef.current,   { opacity: 0 });
 
       // ── Entrance timeline ─────────────────────────────────────────────────
-      const tl = gsap.timeline({ delay: 0.15 });
+      const tl = gsap.timeline({ delay: 0.05 });
 
       tl
         // 1. Neural grid fades in
         .to(gridRef.current, {
-          opacity: 1, duration: 1.8, ease: 'power2.inOut',
+          opacity: 1, duration: 1.0, ease: 'power2.inOut',
         })
         // 2. Ruled line scaleX 0 → 1
         .to(lineRef.current, {

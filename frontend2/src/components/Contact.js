@@ -154,12 +154,6 @@ export default function Contact() {
           </a>
         </div>
 
-        {/* ── Footer ── */}
-        <footer className="contact-footer">
-          <span className="contact-footer__copy">Byron Neaw Aik Ka · 2026</span>
-          <span className="contact-footer__loc">AI Engineer · EY Malaysia</span>
-        </footer>
-
       </div>
     </section>
   );

@@ -242,20 +242,22 @@ export default function Projects() {
     if (!rows.length) return;
 
     const ctx = gsap.context(() => {
+      // Set visible immediately — no stagger entrance for long lists
+      gsap.set(rows, { opacity: 1, y: 0, filter: 'blur(0px)' });
+      // Subtle fade-in for first 6 only
       gsap.fromTo(
-        rows,
-        { opacity: 0, y: 10, filter: 'blur(4px)' },
+        rows.slice(0, 6),
+        { opacity: 0, y: 8 },
         {
           opacity: 1,
           y: 0,
-          filter: 'blur(0px)',
-          duration: 0.6,
-          stagger: 0.08,
+          duration: 0.5,
+          stagger: 0.06,
           ease: 'power2.out',
           scrollTrigger: {
             trigger: sectionRef.current,
-            start: 'top 80%',
-            toggleActions: 'play none none none',
+            start: 'top 85%',
+            once: true,
           },
         }
       );
