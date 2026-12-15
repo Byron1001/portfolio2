@@ -46,54 +46,37 @@ function App() {
           scrollTrigger: {
             trigger:            header,
             start:              'top 90%',
-            once:               true,
+            end:                'top 35%',
+            scrub:              0.6,
             invalidateOnRefresh: true,
           },
         });
 
         if (num) {
           tl.fromTo(num,
-            { opacity: 0, x: -20 },
-            { opacity: 0.12, x: 0, duration: 0.65, ease: 'power2.out', immediateRender: false }
+            { opacity: 0, x: -24 },
+            { opacity: 0.12, x: 0, duration: 0.5, ease: 'none' }
           );
         }
 
         if (label) {
           tl.fromTo(label,
-            { opacity: 0, y: 16 },
-            { opacity: 1, y: 0, duration: 0.75, ease: 'power3.out', immediateRender: false },
-            num ? '-=0.45' : 0
+            { opacity: 0, y: 22 },
+            { opacity: 1, y: 0, duration: 0.5, ease: 'none' },
+            0.2
           );
         }
       });
     });
 
-    // Refresh after Hero pin settles — also on window load as backup
     const t1 = setTimeout(() => ScrollTrigger.refresh(), 500);
     const t2 = setTimeout(() => ScrollTrigger.refresh(), 1200);
     const onLoad = () => ScrollTrigger.refresh();
     window.addEventListener('load', onLoad);
 
-    // Failsafe: if anything is still invisible after 2.5s, force it visible
-    const failsafe = setTimeout(() => {
-      document.querySelectorAll(
-        '.section-index, .exp-number, .projects-index'
-      ).forEach(el => {
-        if (parseFloat(gsap.getProperty(el, 'opacity')) < 0.1)
-          gsap.set(el, { opacity: 0.12, x: 0 });
-      });
-      document.querySelectorAll(
-        '.section-label, .exp-title, .projects-title'
-      ).forEach(el => {
-        if (parseFloat(gsap.getProperty(el, 'opacity')) < 0.1)
-          gsap.set(el, { opacity: 1, y: 0 });
-      });
-    }, 2500);
-
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
-      clearTimeout(failsafe);
       window.removeEventListener('load', onLoad);
       ctx.revert();
     };
