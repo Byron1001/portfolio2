@@ -22,8 +22,8 @@ const PROJECTS = [
     name: 'Depression NLP Dataset',
     year: '2022',
     description:
-      'Published mental health NLP dataset (46k labelled posts) and trained a depression classification model on HuggingFace. The model has accumulated 22.7M downloads. The dataset has been cited in 4 published academic papers by external researchers.',
-    metric: '22.7M downloads',
+      'Published mental health NLP dataset (46k labelled posts) and trained a depression classification model on HuggingFace. The dataset (46k labelled posts) has been cited in 4 published academic papers. The model (22.7M params) achieves 95.6% accuracy on depression detection.',
+    metric: '95.6% accuracy',
     tags: ['HuggingFace', 'NLP', 'Text Classification', 'PyTorch'],
     link: 'https://huggingface.co/ziq/depression_tweet',
     image: null,
