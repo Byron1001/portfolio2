@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Experience.css';
 
-gsap.registerPlugin(ScrollTrigger);
 
 const EXPERIENCES = [
   {

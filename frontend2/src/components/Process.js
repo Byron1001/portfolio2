@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Process.css';
 
-gsap.registerPlugin(ScrollTrigger);
 
 const STEPS = [
   {

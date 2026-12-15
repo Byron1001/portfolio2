@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Hero.css';
 
-gsap.registerPlugin(ScrollTrigger);
 
 // ── Role cycling data ──────────────────────────────────────────────────────
 const ROLES = [

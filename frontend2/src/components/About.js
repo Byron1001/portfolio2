@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './About.css';
 
-gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
   { value: 1, suffix: '+', label: 'Years at EY' },

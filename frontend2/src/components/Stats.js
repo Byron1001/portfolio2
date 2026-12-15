@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Stats.css';
 
-gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
   { value: 0.997,  label: 'R² Score',       context: 'UHI prediction — EY Challenge top-20',      prefix: '',    suffix: '',  decimals: 3 },
