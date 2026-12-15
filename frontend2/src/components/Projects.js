@@ -3,6 +3,25 @@ import { gsap } from 'gsap';
 
 import './Projects.css';
 
+const P = `${process.env.PUBLIC_URL}/images/icons/`;
+
+const TAG_ICONS = {
+  'Python':         'python',
+  'PyTorch':        'pytorch',
+  'FastAPI':        'fastapi',
+  'Docker':         'docker',
+  'OpenCV':         'opencv',
+  'HuggingFace':    'huggingface',
+  'Scikit-learn':   'scikitlearn',
+  'Next.js':        'nextdotjs',
+  'TypeScript':     'typescript',
+  'React':          'react',
+  'Supabase':       'supabase',
+  'GitHub Actions': 'githubactions',
+  'Pandas':         'pandas',
+  'Kaggle':         'kaggle',
+  'Mastercard':     'mastercard',
+};
 
 const PROJECTS = [
   {
@@ -314,11 +333,22 @@ export default function Projects() {
                   <div className="project-panel-content">
                     <p className="project-description">{project.description}</p>
                     <div className="project-tags">
-                      {project.tags.map((tag) => (
-                        <span key={tag} className="project-tag">
-                          {tag}
-                        </span>
-                      ))}
+                      {project.tags.map((tag) => {
+                        const icon = TAG_ICONS[tag];
+                        return (
+                          <span key={tag} className="project-tag">
+                            {icon && (
+                              <img
+                                src={`${P}${icon}.svg`}
+                                alt=""
+                                aria-hidden="true"
+                                className="project-tag-icon"
+                              />
+                            )}
+                            {tag}
+                          </span>
+                        );
+                      })}
                     </div>
                     <a
                       href={project.link}

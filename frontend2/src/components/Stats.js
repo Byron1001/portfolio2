@@ -1,7 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { gsap } from 'gsap';
 import './Stats.css';
-
 
 const STATS = [
   {
@@ -10,7 +8,6 @@ const STATS = [
     context: 'Python, ML/AI, full-stack development since 2019',
     prefix: '',
     suffix: '+',
-    decimals: 0,
   },
   {
     value: 2,
@@ -18,7 +15,6 @@ const STATS = [
     context: 'AI Engineer, Consulting AI & Data, Kuala Lumpur',
     prefix: '',
     suffix: '+',
-    decimals: 0,
   },
   {
     value: 13,
@@ -26,7 +22,6 @@ const STATS = [
     context: 'Research, full-stack apps, live products, open source',
     prefix: '',
     suffix: '',
-    decimals: 0,
   },
   {
     value: 6,
@@ -34,52 +29,43 @@ const STATS = [
     context: 'Academic citations — NLP datasets used in published research',
     prefix: '',
     suffix: '+',
-    decimals: 0,
   },
 ];
 
-function fmt(val, decimals) {
-  if (decimals > 0) return val.toFixed(decimals);
-  return Math.round(val).toLocaleString('en-US');
+function countUp(el, target, suffix, prefix, delay = 0) {
+  const DURATION = 1600;
+  setTimeout(() => {
+    const start = performance.now();
+    const step = (now) => {
+      const t = Math.min((now - start) / DURATION, 1);
+      const eased = 1 - Math.pow(1 - t, 3); // easeOutCubic
+      el.textContent = prefix + Math.round(eased * target) + suffix;
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }, delay);
 }
 
 export default function Stats() {
   const sectionRef = useRef(null);
-  const numRefs = useRef([]);
+  const numRefs   = useRef([]);
+  const fired     = useRef(false);
 
   useEffect(() => {
-    const ctx = gsap.context(() => {
-      // Fade in items (time-based, quick)
-      gsap.from(numRefs.current, {
-        opacity: 0,
-        y: 20,
-        duration: 0.5,
-        stagger: 0.08,
-        ease: 'power2.out',
-        scrollTrigger: { trigger: sectionRef.current, start: 'top 80%', once: true },
-      });
-
-      // Scrub numbers to scroll position
-      STATS.forEach((stat, i) => {
-        const proxy = { val: 0 };
-        gsap.to(proxy, {
-          val: stat.value,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: 'top 85%',
-            end: 'bottom 30%',
-            scrub: 1.5,
-          },
-          onUpdate: () => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !fired.current) {
+          fired.current = true;
+          STATS.forEach((stat, i) => {
             const el = numRefs.current[i];
-            if (el) el.textContent = stat.prefix + fmt(proxy.val, stat.decimals) + stat.suffix;
-          },
-        });
-      });
-    }, sectionRef);
-
-    return () => ctx.revert();
+            if (el) countUp(el, stat.value, stat.suffix, stat.prefix, i * 120);
+          });
+        }
+      },
+      { threshold: 0.35 }
+    );
+    if (sectionRef.current) observer.observe(sectionRef.current);
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -92,9 +78,9 @@ export default function Stats() {
               <div
                 className="stat-number"
                 ref={el => { numRefs.current[i] = el; }}
-                aria-label={`${stat.prefix}${fmt(stat.value, stat.decimals)}${stat.suffix} ${stat.label}`}
+                aria-label={`${stat.prefix}${stat.value}${stat.suffix} ${stat.label}`}
               >
-                {stat.prefix + fmt(stat.value, stat.decimals) + stat.suffix}
+                {stat.prefix}0{stat.suffix}
               </div>
               <p className="stat-label">{stat.label}</p>
               <p className="stat-context">{stat.context}</p>
