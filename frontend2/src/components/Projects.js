@@ -33,7 +33,7 @@ const PROJECTS = [
     metric: '91.7% detection',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
     link: 'https://github.com/Byron1001/DocTrustAI',
-    image: `${process.env.PUBLIC_URL}/images/projects/doctrust.png`,
+    image: `${process.env.PUBLIC_URL}/images/projects/doctrust-pipeline.png`,
     badge: 'Master\'s Thesis',
   },
   {
@@ -358,6 +358,17 @@ export default function Projects() {
                     >
                       → View on GitHub
                     </a>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        className="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ marginLeft: '1.5rem' }}
+                      >
+                        → View Live ↗
+                      </a>
+                    )}
                   </div>
 
                   {project.image && (

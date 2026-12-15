@@ -125,11 +125,11 @@ export default function About() {
         <div className="about-right">
           <div className="about-photo-wrap" ref={photoWrapRef}>
             <img
-              src={`${process.env.PUBLIC_URL}/images/byron.jpg`}
+              src={`${process.env.PUBLIC_URL}/images/byron_ai.png`}
               alt="Byron Neaw Aik Ka"
               onError={(e) => {
                 e.target.onerror = null;
-                e.target.src = `${process.env.PUBLIC_URL}/images/byron_ai.png`;
+                e.target.src = `${process.env.PUBLIC_URL}/images/byron.jpg`;
               }}
             />
           </div>

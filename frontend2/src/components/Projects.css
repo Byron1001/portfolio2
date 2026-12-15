@@ -147,10 +147,9 @@
 }
 
 .project-panel-inner {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 2rem;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
   padding: 0 0.75rem 1.75rem 3rem;
   background: rgba(0,82,255,0.015);
 }
@@ -208,17 +207,20 @@
 .project-link:hover { opacity: 0.65; }
 
 .project-image-wrap {
-  flex-shrink: 0;
-  width: 180px;
+  width: 100%;
+  margin-top: 1.25rem;
 }
 
 .project-image {
   width: 100%;
-  aspect-ratio: 16/10;
+  max-height: 480px;
   object-fit: cover;
+  object-position: top;
   border: 1px solid var(--border);
-  opacity: 0.85;
+  border-radius: 4px;
+  opacity: 0.9;
   transition: opacity 0.3s ease;
+  display: block;
 }
 .project-row.is-open .project-image { opacity: 1; }
 
