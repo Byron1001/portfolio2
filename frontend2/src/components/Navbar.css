@@ -7,10 +7,7 @@
   z-index:         300;
   border-radius:   9999px;
   height:          52px;
-  display:         flex;
-  align-items:     center;
-  gap:             2.5rem;
-  padding:         0 1.5rem;
+  width:           min(860px, calc(100vw - 2rem));
   background:      rgba(249, 249, 247, 0.70);
   border:          1px solid rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(16px);
@@ -22,8 +19,6 @@
     background     0.3s cubic-bezier(0.32, 0.72, 0, 1),
     border-color   0.3s cubic-bezier(0.32, 0.72, 0, 1),
     box-shadow     0.3s cubic-bezier(0.32, 0.72, 0, 1);
-  white-space: nowrap;
-  max-width: calc(100vw - 2rem);
 }
 
 .navbar--scrolled {
@@ -32,13 +27,14 @@
   box-shadow:   0 8px 32px rgba(0, 0, 0, 0.08);
 }
 
-/* ─── Inner layout wrapper ───────────────────────────────────────── */
+/* ─── Inner — 3-col grid: logo | links | cta ────────────────────── */
 .navbar__inner {
-  display: flex;
+  display:     grid;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
-  flex: 1;
-  min-width: 0;
-  gap: 0;
+  height:      100%;
+  padding:     0 1.5rem;
+  gap:         1rem;
 }
 
 /* ─── Logo ───────────────────────────────────────────────────────── */
