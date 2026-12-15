@@ -118,11 +118,11 @@
 
 .contact-info-label {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   color: var(--ink-faint);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  min-width: 60px;
+  min-width: 70px;
   flex-shrink: 0;
 }
 
@@ -239,7 +239,7 @@
 
 .contact-response-note {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   color: var(--ink-faint);
   letter-spacing: 0.06em;
   text-align: center;

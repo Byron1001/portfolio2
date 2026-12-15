@@ -1,66 +1,66 @@
 /* ── Stats — inverted dark section ─────────────────────── */
 .stats-section {
   background: #0D0D0D;
-  padding: 5rem 5vw;
+  padding: 8rem 6vw;
   box-shadow: 0 -1px 0 rgba(0,0,0,0.05);
 }
 
 .stats-eyebrow {
   font-family: var(--font-mono, monospace);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  color: rgba(237, 233, 224, 0.4);
-  letter-spacing: 0.16em;
+  color: rgba(237, 233, 224, 0.7);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  margin-bottom: 2.5rem;
+  margin-bottom: 3rem;
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.07);
 }
 
 .stat-item {
   background: #0D0D0D;
-  padding: 2.25rem 2rem;
+  padding: 3rem 2.5rem;
   transition: background 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .stat-item:hover {
-  background: #111111;
+  background: #131313;
 }
 
 .stat-number {
   font-family: var(--font-sans, sans-serif);
-  font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+  font-size: clamp(3rem, 5vw, 5.5rem);
   font-weight: 700;
   letter-spacing: -0.04em;
   color: #4D88FF;
   line-height: 1;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.65rem;
   transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .stat-item:hover .stat-number {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .stat-label {
   font-family: var(--font-sans, sans-serif);
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 600;
-  color: rgba(237, 233, 224, 0.75);
-  margin-bottom: 0.3rem;
+  color: rgba(237, 233, 224, 0.95);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
 }
 
 .stat-context {
   font-family: var(--font-mono, monospace);
-  font-size: 0.68rem;
-  color: rgba(237, 233, 224, 0.35);
-  font-style: italic;
-  line-height: 1.5;
+  font-size: 0.75rem;
+  color: rgba(237, 233, 224, 0.6);
+  line-height: 1.6;
 }
 
 /* ── Responsive ─────────────────────────────────────────── */
@@ -71,11 +71,11 @@
 }
 
 @media (max-width: 480px) {
+  .stats-section { padding: 5rem 5vw; }
   .stats-grid {
     grid-template-columns: 1fr;
   }
-
   .stat-item {
-    padding: 2rem 1.5rem;
+    padding: 2.5rem 1.75rem;
   }
 }

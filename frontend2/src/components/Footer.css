@@ -41,7 +41,7 @@
 
 .footer-tagline-sub {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   color: rgba(255,255,255,0.4);
   letter-spacing: 0.03em;
 }
@@ -58,7 +58,7 @@
 .footer-col-title {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: rgba(255,255,255,0.3);
@@ -95,7 +95,7 @@
 .footer-email,
 .footer-whatsapp {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   color: rgba(255,255,255,0.35);
   text-decoration: none;
   letter-spacing: 0.03em;
@@ -115,14 +115,14 @@
 
 .footer-copy {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.82rem;
   color: rgba(255,255,255,0.25);
   letter-spacing: 0.05em;
 }
 
 .footer-top-btn {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   color: rgba(255,255,255,0.35);
   letter-spacing: 0.06em;
   background: none;

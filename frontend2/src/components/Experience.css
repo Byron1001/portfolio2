@@ -25,7 +25,7 @@
 /* Individual item */
 .exp-item {
   position: relative;
-  padding: 2.5rem 0 2.5rem 1.5rem;
+  padding: 3rem 0 3rem 1.5rem;
   border-top: 1px solid var(--border);
   transition: background 0.3s cubic-bezier(0.32, 0.72, 0, 1);
 }
@@ -136,21 +136,21 @@
   text-transform: uppercase;
 }
 
-/* Date range */
+/* Period & badge row */
 .exp-period {
   font-family: var(--font-mono, monospace);
-  font-size: 0.7rem;
+  font-size: 0.82rem;
   color: var(--ink-faint);
 }
 
 /* Role title */
 .exp-role {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.2rem;
-  font-weight: 600;
+  font-size: 1.45rem;
+  font-weight: 700;
   color: var(--ink);
   letter-spacing: -0.02em;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.3rem;
 }
 
 /* Company name */
@@ -183,7 +183,7 @@
 
 .exp-company {
   font-family: var(--font-mono, monospace);
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   color: var(--ink-muted);
   margin: 0;
 }
@@ -196,10 +196,10 @@
 }
 
 .exp-highlight-item {
-  font-size: 0.88rem;
+  font-size: 1rem;
   color: var(--ink-muted);
-  line-height: 1.65;
-  padding: 0.45rem 0;
+  line-height: 1.75;
+  padding: 0.65rem 0;
   border-top: 1px solid var(--border);
   display: flex;
   gap: 0.75rem;
@@ -226,10 +226,10 @@
 
 .exp-tag {
   font-family: var(--font-mono, monospace);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   color: var(--ink-faint);
   border: 1px solid var(--border);
-  padding: 0.2rem 0.5rem;
+  padding: 0.25rem 0.6rem;
   border-radius: 3px;
   transition: border-color 0.25s cubic-bezier(0.32, 0.72, 0, 1),
               color 0.25s cubic-bezier(0.32, 0.72, 0, 1);
