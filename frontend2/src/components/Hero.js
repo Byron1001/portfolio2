@@ -7,7 +7,7 @@ import './Hero.css';
 const ROLES = [
   'AI Engineer · Ernst & Young',
   'Master\'s Researcher · Universiti Malaya',
-  'Builder. Researcher. Consultant.',
+  'AI · Research · Available now.',
 ];
 
 // ── Neural grid: nodes + edges ─────────────────────────────────────────────
@@ -230,7 +230,7 @@ export default function Hero() {
       const chapters = [
         'AI Engineer · Ernst & Young',
         'Master\'s Researcher · Universiti Malaya',
-        'Available · Kuala Lumpur',
+        'AI · Research · Available now.',
       ];
 
       const storyTl = gsap.timeline({
