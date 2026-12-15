@@ -219,8 +219,7 @@
   }
 
   .hero-label {
-    top:   calc(0.75rem + 52px + 1rem);
-    right: 5vw;
+    display: none; /* prevent overflow from long nowrap text on mobile */
   }
 
   .hero-name-primary,

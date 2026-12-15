@@ -7,7 +7,7 @@ import './About.css';
 const STATS = [
   { label: 'Years at EY', value: 2, suffix: '+' },
   { label: 'Years coding', value: 5, suffix: '+' },
-  { label: 'Projects shipped', value: 5, suffix: '+' },
+  { label: 'HuggingFace downloads', value: 22, suffix: 'M+' },
 ];
 
 export default function About() {

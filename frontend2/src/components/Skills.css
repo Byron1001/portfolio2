@@ -9,7 +9,11 @@
   font-style: italic;
   font-size: 1.05rem;
   color: var(--ink-muted);
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
+}
+
+.skills .section-header {
+  margin-bottom: 2rem;
 }
 
 .skills-grid {
@@ -56,6 +60,7 @@
 .skill-tag {
   font-family: var(--font-mono);
   font-size: 0.75rem;
+  font-weight: 500;
   color: var(--ink-muted);
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--border);
