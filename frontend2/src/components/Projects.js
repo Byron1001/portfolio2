@@ -78,7 +78,7 @@ const PROJECTS = [
       'A nutrition app that reads any recipe URL and predicts the sugar levels of ingredients — using AI that runs entirely in the browser, no server needed.',
     metric: 'Runs in browser',
     tags: ['HuggingFace', 'ONNX', 'Next.js', 'FastAPI', 'SHAP'],
-    link: 'https://github.com/Byron1001/DietHub-NLP',
+    link: 'https://github.com/aakorry/DietHub-NLP',
     image: `${process.env.PUBLIC_URL}/images/projects/diethub.png`,
     badge: 'Full-Stack',
   },
