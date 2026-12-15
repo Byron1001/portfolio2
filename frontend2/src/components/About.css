@@ -1,0 +1,90 @@
+/* ============================================================
+   About.css — extension styles for the About section.
+
+   The section shell (.about, .about-body, .about-statement,
+   .about-bio, .about-tags, .about-links, .about-link, .tag,
+   .tag--accent, .section-header / index / label) are all
+   defined in App.css. Only new elements and necessary
+   overrides live here.
+   ============================================================ */
+
+/* Right column: flex stack replaces implicit block flow */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Reset App.css bottom-margins that would double-count with flex gap */
+.about-right .about-bio  { margin-bottom: 0; }
+.about-right .about-tags { margin-bottom: 0; }
+
+/* ---- Photo wrapper -------------------------------------------
+   Uses .about-photo-wrap (not .about-photo) so it doesn't
+   conflict with App.css. Supports clip-path wipe animation.
+   ------------------------------------------------------------ */
+.about-photo-wrap {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  will-change: clip-path;
+}
+
+.about-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.about-photo-wrap:hover img {
+  transform: scale(1.02);
+}
+
+/* ---- Stats row ---------------------------------------------- */
+.about-stats {
+  display: flex;
+  align-items: stretch;
+}
+
+.about-stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0 1.5rem;
+}
+
+.about-stat:first-child { padding-left: 0; }
+.about-stat:last-child  { padding-right: 0; }
+
+.about-stat + .about-stat {
+  border-left: 1px solid var(--border-mid);
+}
+
+.about-stat__num {
+  font-family: var(--font-sans);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.about-stat__label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+/* ---- Responsive --------------------------------------------- */
+@media (max-width: 768px) {
+  .about-stat          { padding: 0 0.75rem; }
+  .about-stat__num     { font-size: 2rem; }
+  .about-stat__label   { font-size: 0.6rem; }
+}

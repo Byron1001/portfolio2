@@ -1,0 +1,124 @@
+/* ── Stats / Social Proof ───────────────────────────────────────────── */
+
+.stats-section {
+  background: var(--ink);
+  padding: 5rem 0;
+}
+
+/* Eyebrow label */
+.stats-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #4d8aff;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 3rem;
+}
+
+/* Max-width wrapper */
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/*
+ * Grid table borders:
+ * container supplies border-top + border-left (outer frame top/left edges),
+ * each item supplies border-right + border-bottom — no nth-child tricks needed,
+ * works cleanly at any column count.
+ */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ── Stat item ──────────────────────────────────────────────────────── */
+
+.stat-item {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background var(--transition);
+  cursor: default;
+}
+
+.stat-item:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+/* ── Number ─────────────────────────────────────────────────────────── */
+
+.stat-number {
+  font-family: var(--font-sans);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: #4d8aff;
+  line-height: 1;
+  margin-bottom: 0.6rem;
+  display: inline-block;
+  transform-origin: left center;
+  transition: transform var(--transition), text-shadow var(--transition);
+}
+
+.stat-item:hover .stat-number {
+  transform: scale(1.05);
+  text-shadow: 0 0 28px rgba(77, 138, 255, 0.55);
+}
+
+/* ── Label ──────────────────────────────────────────────────────────── */
+
+.stat-label {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 0.35rem;
+}
+
+/* ── Context ────────────────────────────────────────────────────────── */
+
+.stat-context {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.45);
+  font-style: italic;
+  line-height: 1.55;
+  margin: 0;
+  transition: color var(--transition);
+}
+
+.stat-item:hover .stat-context {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────── */
+
+/* Tablet: 2-col × 3-row */
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1-col */
+@media (max-width: 600px) {
+  .stats-section {
+    padding: 3.5rem 0;
+  }
+
+  .stats-container {
+    padding: 0 1.25rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item {
+    padding: 2rem 1.25rem;
+  }
+}

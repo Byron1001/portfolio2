@@ -1,0 +1,141 @@
+/* ============================================================
+   Skills Section
+   ============================================================ */
+
+.skills {
+  padding: var(--section-pad);
+  border-top: 1px solid var(--border);
+}
+
+/* ---------- Header ---------- */
+
+.skills-header {
+  margin-bottom: 3rem;
+}
+
+.skills-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.6rem;
+}
+
+.skills-title {
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.1;
+  margin: 0;
+}
+
+/* ---------- Intro ---------- */
+
+.skills-intro {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--ink-muted);
+  margin-bottom: 3rem;
+  /* initial clip-path is set by GSAP before first paint */
+}
+
+/* ---------- Grid ---------- */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--border);
+}
+
+/* ---------- Card ---------- */
+
+.skill-card {
+  background: var(--white);
+  padding: 2rem;
+  border: 1px solid transparent;
+  transition:
+    border-color var(--transition),
+    box-shadow  var(--transition);
+}
+
+.skill-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 24px rgba(0, 82, 255, 0.08);
+}
+
+/* ---------- Card title ---------- */
+
+.skill-card-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 1rem 0;
+  transition: color var(--transition);
+}
+
+.skill-card:hover .skill-card-title {
+  color: var(--accent);
+}
+
+/* ---------- Tags ---------- */
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.skill-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1;
+  padding: 0.32rem 0.65rem;
+  border-radius: 2px;
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+  background: transparent;
+  cursor: default;
+  transition:
+    background     var(--transition),
+    border-color   var(--transition),
+    transform      var(--transition),
+    box-shadow     var(--transition);
+}
+
+/* Primary skill tag */
+.skill-tag--primary {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+/* Secondary tag hover */
+.skill-tag:not(.skill-tag--primary):hover {
+  background: var(--bg-alt);
+  border-color: var(--border-mid);
+}
+
+/* Primary tag hover */
+.skill-tag--primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 10px rgba(0, 82, 255, 0.18);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 1.5rem;
+  }
+}

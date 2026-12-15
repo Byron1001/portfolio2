@@ -1,0 +1,310 @@
+/* ── Projects Section ──────────────────────────────────────────── */
+.projects-section {
+  padding: var(--section-pad);
+  background: var(--bg);
+}
+
+/* Section Header -------------------------------------------------- */
+.projects-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  margin-bottom: 3.5rem;
+}
+
+.projects-index {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.1em;
+}
+
+.projects-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+/* Projects List --------------------------------------------------- */
+.projects-list {
+  border-top: 1px solid var(--border);
+}
+
+/* Project Row ----------------------------------------------------- */
+.project-row {
+  border-bottom: 1px solid var(--border);
+  border-left: 2px solid transparent;
+  transition:
+    border-left-color var(--transition),
+    background var(--transition);
+}
+
+.project-row:hover,
+.project-row.is-open {
+  border-left-color: var(--accent);
+}
+
+/* Row Header Button ----------------------------------------------- */
+.project-row-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition:
+    background var(--transition),
+    padding-left var(--transition);
+}
+
+.project-row:hover .project-row-header,
+.project-row.is-open .project-row-header {
+  background: var(--bg-alt);
+  padding-left: 2rem;
+}
+
+/* Project Number */
+.project-number {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.06em;
+  min-width: 2rem;
+  flex-shrink: 0;
+}
+
+/* Project Name */
+.project-name {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+  flex: 1;
+  letter-spacing: -0.01em;
+  transition: color var(--transition);
+}
+
+.project-row:hover .project-name {
+  color: var(--accent);
+}
+
+/* Badges ---------------------------------------------------------- */
+.project-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Category badge */
+.project-badge {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.55rem;
+  border-radius: 2px;
+}
+
+.badge--research {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.badge--fullstack {
+  background: rgba(100, 50, 200, 0.07);
+  color: #6432C8;
+}
+
+.badge--competition {
+  background: rgba(200, 85, 0, 0.08);
+  color: #B85000;
+}
+
+.badge--live {
+  background: rgba(0, 168, 107, 0.09);
+  color: #007A50;
+}
+
+/* Metric badge */
+.project-metric {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.22rem 0.6rem;
+  border-radius: 2px;
+  letter-spacing: 0.03em;
+  transition: box-shadow var(--transition);
+}
+
+.project-row:hover .project-metric {
+  box-shadow:
+    0 0 0 1px rgba(0, 82, 255, 0.3),
+    0 0 10px rgba(0, 82, 255, 0.12);
+}
+
+.metric--live {
+  color: #007A50;
+  background: rgba(0, 168, 107, 0.09);
+}
+
+.project-row:hover .metric--live {
+  box-shadow:
+    0 0 0 1px rgba(0, 168, 107, 0.4),
+    0 0 10px rgba(0, 168, 107, 0.12);
+}
+
+/* Year */
+.project-year {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+  min-width: 2.5rem;
+  text-align: right;
+}
+
+/* Chevron */
+.project-chevron {
+  color: var(--ink-faint);
+  display: block;
+  flex-shrink: 0;
+  transition:
+    transform var(--transition),
+    color var(--transition);
+}
+
+.project-row:hover .project-chevron {
+  color: var(--ink-muted);
+}
+
+.project-chevron.is-open {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+/* Collapsible Panel ----------------------------------------------- */
+.project-panel {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    max-height 0.42s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    opacity 0.28s ease;
+}
+
+.project-row.is-open .project-panel {
+  max-height: 300px;
+  opacity: 1;
+}
+
+/* Panel Inner */
+.project-panel-inner {
+  display: flex;
+  gap: 2.5rem;
+  padding: 0.25rem 1.5rem 2rem 2rem;
+  align-items: flex-start;
+}
+
+/* Panel text content */
+.project-panel-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.project-description {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  line-height: 1.72;
+  margin: 0 0 1.1rem;
+}
+
+/* Tags */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.project-tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--ink-muted);
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  padding: 0.22rem 0.55rem;
+  border-radius: 2px;
+  letter-spacing: 0.04em;
+}
+
+/* GitHub link */
+.project-link {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  display: inline-block;
+  transition: opacity var(--transition);
+}
+
+.project-link:hover {
+  opacity: 0.65;
+  text-decoration: underline;
+}
+
+/* Project Image --------------------------------------------------- */
+.project-image-wrap {
+  flex-shrink: 0;
+}
+
+.project-image {
+  width: 200px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  border: 1px solid var(--border-mid);
+  object-fit: cover;
+}
+
+/* Responsive ------------------------------------------------------ */
+@media (max-width: 700px) {
+  .project-row-header {
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  /* hide category label; keep metric which is more informative */
+  .project-badge {
+    display: none;
+  }
+
+  /* hide year on small screens */
+  .project-year {
+    display: none;
+  }
+
+  .project-panel-inner {
+    flex-direction: column;
+    padding: 0.25rem 1rem 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .project-image {
+    width: 100%;
+    max-width: 260px;
+  }
+}
