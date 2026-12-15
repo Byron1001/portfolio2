@@ -47,7 +47,7 @@ export default function About() {
 
         <div className="about-right">
           <div className="about-photo about-detail">
-            <span>Profile Photo</span>
+            <img src="/images/byron.jpg" alt="Byron Neaw Aik Ka" />
           </div>
 
           <p className="about-bio about-detail">

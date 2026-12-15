@@ -255,20 +255,21 @@
   width: 100%;
   max-width: 280px;
   aspect-ratio: 3/4;
-  background: var(--bg-alt);
+  overflow: hidden;
   border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   margin-bottom: 2rem;
 }
 
-.about-photo span {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--ink-faint);
-  letter-spacing: 0.08em;
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.6s ease;
 }
+
+.about-photo:hover img { transform: scale(1.03); }
 
 .about-bio {
   font-size: 1rem;
@@ -427,21 +428,38 @@
 
 .project-detail {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 2rem;
+  grid-template-columns: 1fr 200px;
+  gap: 2.5rem;
   align-items: start;
   overflow: hidden;
   max-height: 0;
   opacity: 0;
-  transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease;
+  transition: max-height 0.45s ease, opacity 0.3s ease, padding 0.3s ease;
   padding: 0 1rem 0 3rem;
 }
 
 .project-row--open .project-detail {
-  max-height: 200px;
+  max-height: 260px;
   opacity: 1;
   padding: 0 1rem 1.75rem 3rem;
 }
+
+.project-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.project-img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  opacity: 0.88;
+  transition: opacity var(--transition);
+}
+
+.project-row--open .project-img { opacity: 1; }
 
 .project-desc {
   font-size: 0.9rem;
@@ -471,9 +489,8 @@
   font-size: 0.75rem;
   color: var(--accent);
   letter-spacing: 0.04em;
-  white-space: nowrap;
+  display: inline-block;
   transition: opacity var(--transition);
-  flex-shrink: 0;
 }
 
 .project-link:hover { opacity: 0.65; }
@@ -547,9 +564,138 @@
 }
 
 /* =========================================================
-   RESPONSIVE
+   EXPERIENCE
+   ========================================================= */
+.experience {
+  padding: var(--section-pad);
+  border-top: 1px solid var(--border);
+}
+
+.exp-list { margin-top: 1rem; }
+
+.exp-item {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 2rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.exp-item:last-child { border-bottom: 1px solid var(--border); }
+
+.exp-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.08em;
+  padding-top: 0.5rem;
+}
+
+.exp-period {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.exp-current {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(0, 82, 255, 0.2);
+  font-size: 0.65rem;
+  padding: 0.1rem 0.55rem;
+  letter-spacing: 0.08em;
+}
+
+.exp-role {
+  font-family: var(--font-sans);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.3rem;
+}
+
+.exp-company {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.5rem;
+}
+
+.exp-highlights {
+  margin-bottom: 1.5rem;
+}
+
+.exp-highlights li {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 0.75rem;
+}
+
+.exp-highlights li::before {
+  content: '—';
+  color: var(--ink-faint);
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  margin-top: 0.1rem;
+}
+
+.exp-stack {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.exp-stack-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-faint);
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--border);
+  letter-spacing: 0.04em;
+}
+
+/* =========================================================
+   CONTACT — GitHub chart
+   ========================================================= */
+.contact-github {
+  margin-top: 3.5rem;
+}
+
+.contact-github-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.contact-github-chart {
+  width: 100%;
+  max-width: 720px;
+  opacity: 0.85;
+  filter: contrast(1.05);
+}
+
+/* =========================================================
+   RESPONSIVE — Experience
    ========================================================= */
 @media (max-width: 768px) {
+  .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .exp-num { display: none; }
+
   .navbar { padding: 1.25rem 5vw; }
   .nav-links { display: none; }
 
@@ -568,6 +714,7 @@
   .project-header { grid-template-columns: 2.5rem 1fr; }
   .project-year { display: none; }
   .project-detail { grid-template-columns: 1fr; }
+  .project-img { display: none; }
 
   .contact-footer { flex-direction: column; gap: 0.5rem; align-items: flex-start; }
 }

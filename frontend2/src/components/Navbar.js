@@ -14,7 +14,7 @@ export default function Navbar() {
       <span className="nav-logo">BN</span>
       <ul className="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Work</a></li>
         <li><a href="#projects">Projects</a></li>
       </ul>
       <a href="#contact" className="nav-cta">Contact</a>

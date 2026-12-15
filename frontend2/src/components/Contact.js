@@ -32,7 +32,7 @@ export default function Contact() {
   return (
     <section className="contact" id="contact" ref={contactRef}>
       <div className="section-header">
-        <span className="section-index">04</span>
+        <span className="section-index">05</span>
         <span className="section-label">Contact</span>
       </div>
 
@@ -59,6 +59,15 @@ export default function Contact() {
           >
             GitHub ↗
           </a>
+        </div>
+
+        <div className="contact-github">
+          <p className="contact-github-label">GitHub Activity</p>
+          <img
+            src="https://ghchart.rshah.org/0052FF/Byron1001"
+            alt="Byron's GitHub contributions over the past year"
+            className="contact-github-chart"
+          />
         </div>
       </div>
 

@@ -87,7 +87,7 @@ export default function Skills() {
   return (
     <section className="skills" id="skills" ref={skillsRef}>
       <div className="section-header">
-        <span className="section-index">02</span>
+        <span className="section-index">03</span>
         <span className="section-label">Skills</span>
       </div>
 

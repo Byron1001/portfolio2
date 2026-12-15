@@ -13,6 +13,7 @@ const PROJECTS = [
       'Multi-agent AI pipeline detecting document tampering via forensic signals (ELA, copy-move, DCT) and VLM verification using Qwen2.5-VL-7B. AUROC up to 0.883 on individual agents; fusion rule combines forensic + VLM verdicts.',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'VLM'],
     link: 'https://github.com/Byron1001/DocTrustAI',
+    image: '/images/projects/doctrust.png',
   },
   {
     id: '02',
@@ -22,6 +23,7 @@ const PROJECTS = [
       'Edge-deployed NLP app that scrapes recipe URLs, fine-tunes DistilBERT for sugar estimation (regression loss 0.069), exports to ONNX int8 for client-side inference, with Llama 2 7B generating health explanations.',
     tags: ['HuggingFace', 'ONNX', 'Next.js', 'FastAPI', 'SHAP'],
     link: 'https://github.com/Byron1001/DietHub-NLP',
+    image: '/images/projects/diethub.png',
   },
   {
     id: '03',
@@ -31,15 +33,17 @@ const PROJECTS = [
       'Urban Heat Island prediction from Sentinel-2 & Landsat-8 satellite data. Extra Trees Regressor achieved R² ≈ 0.997. Secured top-20 finish in the EY Open Science Data Challenge.',
     tags: ['Python', 'Scikit-learn', 'GIS', 'Satellite Data'],
     link: 'https://github.com/Byron1001/uhi_index',
+    image: null,
   },
   {
     id: '04',
     name: 'reFood',
     year: '2024',
     description:
-      'PWA connecting KL restaurants with surplus food buyers at half-price. Fully spec\'d product with time-decay pricing, mystery bag flows, waitlist/FIFO logic, and PDPA compliance. Deployed via GitHub Actions.',
+      "PWA connecting KL restaurants with surplus food buyers at half-price. Fully spec'd product with time-decay pricing, mystery bag flows, waitlist/FIFO logic, and PDPA compliance. Deployed via GitHub Actions.",
     tags: ['Vanilla JS', 'PWA', 'GitHub Actions', 'Service Worker'],
     link: 'https://github.com/Byron1001/reFood',
+    image: '/images/projects/refood.png',
   },
   {
     id: '05',
@@ -49,6 +53,7 @@ const PROJECTS = [
       'Medical visual question answering system aligning a vision encoder with LLaMA using 227k medical image–question pairs. Implements MedVInT-TE and MedVInT-TD architectures; SOTA on PMC-VQA and VQA-RAD benchmarks.',
     tags: ['PyTorch', 'DeepSpeed', 'HuggingFace', 'PMC-LLaMA'],
     link: 'https://github.com/Byron1001/PMC-VQA',
+    image: null,
   },
 ];
 
@@ -77,7 +82,7 @@ export default function Projects() {
   return (
     <section className="projects" id="projects" ref={projectsRef}>
       <div className="section-header">
-        <span className="section-index">03</span>
+        <span className="section-index">04</span>
         <span className="section-label">Selected Work</span>
       </div>
 
@@ -93,24 +98,33 @@ export default function Projects() {
               <span className="project-name">{p.name}</span>
               <span className="project-year">{p.year}</span>
             </div>
+
             <div className="project-detail">
-              <div>
+              <div className="project-detail-main">
                 <p className="project-desc">{p.description}</p>
                 <div className="project-tags">
                   {p.tags.map((t) => (
                     <span key={t} className="project-tag">{t}</span>
                   ))}
                 </div>
+                <a
+                  href={p.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  GitHub ↗
+                </a>
               </div>
-              <a
-                href={p.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="project-link"
-                onClick={(e) => e.stopPropagation()}
-              >
-                GitHub ↗
-              </a>
+              {p.image && (
+                <img
+                  src={p.image}
+                  alt={p.name}
+                  className="project-img"
+                  loading="lazy"
+                />
+              )}
             </div>
           </div>
         ))}
