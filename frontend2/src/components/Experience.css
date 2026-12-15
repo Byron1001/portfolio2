@@ -112,11 +112,37 @@
 }
 
 /* Company name */
+.exp-company-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.exp-company-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 3px;
+}
+
+.exp-company-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .exp-company {
   font-family: var(--font-mono, monospace);
   font-size: 0.75rem;
   color: var(--ink-muted);
-  margin-bottom: 1rem;
+  margin: 0;
 }
 
 /* Highlight list */

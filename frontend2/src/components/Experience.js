@@ -4,9 +4,13 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Experience.css';
 
 
+const I = '/images/icons/';
+
 const EXPERIENCES = [
   {
     id: 'ey',
+    icon: I + 'ey.svg',
+    iconBg: '#FFE600',
     role: 'AI Engineer',
     company: 'Ernst & Young Malaysia',
     team: 'Consulting, AI & Data',
@@ -23,6 +27,8 @@ const EXPERIENCES = [
   },
   {
     id: 'apac',
+    icon: I + 'apac_club.svg',
+    iconBg: '#0052FF',
     role: 'Head of Department',
     company: 'Asia Pacific Analytics Club, APU',
     team: 'Public Relations & Marketing',
@@ -36,21 +42,9 @@ const EXPERIENCES = [
     stack: [],
   },
   {
-    id: 'nextshore',
-    role: 'AI & Market Research Lead',
-    company: 'NextShore (新岸)',
-    team: 'Malaysia–China Expansion Consulting',
-    period: '2024 – Present',
-    current: true,
-    highlights: [
-      'Co-leads AI solutions and market intelligence at a Malaysia–China cross-border consulting firm, helping Chinese companies establish a Malaysian presence.',
-      'Contributes technical AI capability to business expansion projects — market analysis, opportunity identification, and digital solution design.',
-      'Works in a multilingual, cross-cultural team (EN · ZH · MY · 粤) alongside specialists in strategy, partnerships, and brand.',
-    ],
-    stack: ['Python', 'AI Analysis', 'Market Research'],
-  },
-  {
     id: 'um',
+    icon: I + 'um.svg',
+    iconBg: '#003580',
     role: 'Master of Artificial Intelligence (In Progress)',
     company: 'Universiti Malaya (UM)',
     team: 'Faculty of Computer Science & Information Technology',
@@ -66,6 +60,8 @@ const EXPERIENCES = [
   },
   {
     id: 'apu',
+    icon: I + 'apu_simple.svg',
+    iconBg: '#D63E2A',
     role: 'BSc (Hons) Artificial Intelligence',
     company: 'Asia Pacific University (APU)',
     team: 'School of Technology',
@@ -168,9 +164,19 @@ export default function Experience() {
             </div>
 
             <h3 className="exp-role">{exp.role}</h3>
-            <p className="exp-company">
-              {exp.company}&nbsp;&middot;&nbsp;{exp.team}
-            </p>
+            <div className="exp-company-row">
+              {exp.icon && (
+                <span
+                  className="exp-company-icon"
+                  style={{ background: exp.iconBg || 'transparent' }}
+                >
+                  <img src={exp.icon} alt="" aria-hidden="true" />
+                </span>
+              )}
+              <p className="exp-company">
+                {exp.company}&nbsp;&middot;&nbsp;{exp.team}
+              </p>
+            </div>
 
             <ul className="exp-highlights">
               {exp.highlights.map((h, idx) => (
