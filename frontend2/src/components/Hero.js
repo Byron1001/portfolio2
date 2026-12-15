@@ -79,19 +79,19 @@ function NeuralGrid() {
           <path
             d="M 60 0 L 0 0 0 60"
             fill="none"
-            stroke="rgba(0,82,255,0.07)"
+            stroke="rgba(212,165,0,0.07)"
             strokeWidth="0.5"
           />
         </pattern>
         {/* Glow for the main hub node */}
         <radialGradient id="ngHeroGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%"   stopColor="rgba(0,82,255,0.14)" />
-          <stop offset="100%" stopColor="rgba(0,82,255,0)"    />
+          <stop offset="0%"   stopColor="rgba(212,165,0,0.14)" />
+          <stop offset="100%" stopColor="rgba(212,165,0,0)"    />
         </radialGradient>
         {/* Soft glow for active nodes */}
         <radialGradient id="ngActiveGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%"   stopColor="rgba(0,82,255,0.07)" />
-          <stop offset="100%" stopColor="rgba(0,82,255,0)"    />
+          <stop offset="0%"   stopColor="rgba(212,165,0,0.07)" />
+          <stop offset="100%" stopColor="rgba(212,165,0,0)"    />
         </radialGradient>
       </defs>
 
@@ -107,7 +107,7 @@ function NeuralGrid() {
             key={i}
             x1={a.x} y1={a.y}
             x2={b.x} y2={b.y}
-            stroke="rgba(0,82,255,0.15)"
+            stroke="rgba(212,165,0,0.15)"
             strokeWidth="0.75"
           />
         );
@@ -141,12 +141,12 @@ function NeuralGrid() {
               cx={node.x} cy={node.y}
               r={node.r}
               fill={
-                isHero   ? 'rgba(0,82,255,0.90)' :
-                isActive ? 'rgba(0,82,255,0.68)' :
-                isDim    ? 'rgba(0,82,255,0.12)' :
-                           'rgba(0,82,255,0.30)'
+                isHero   ? 'rgba(212,165,0,0.90)' :
+                isActive ? 'rgba(212,165,0,0.68)' :
+                isDim    ? 'rgba(212,165,0,0.12)' :
+                           'rgba(212,165,0,0.30)'
               }
-              stroke={isHero || isActive ? 'none' : 'rgba(0,82,255,0.30)'}
+              stroke={isHero || isActive ? 'none' : 'rgba(212,165,0,0.30)'}
               strokeWidth={isHero || isActive ? 0 : '0.6'}
             />
           </g>

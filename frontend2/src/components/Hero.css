@@ -19,7 +19,12 @@
   pointer-events: none;
 }
 
-.hero-grid svg { width: 100%; height: 100%; }
+/* Convert blue SVG neural grid to warm gold via CSS filter */
+.hero-grid svg {
+  width: 100%;
+  height: 100%;
+  filter: sepia(100%) saturate(300%) hue-rotate(10deg) brightness(0.8);
+}
 
 .hero-label {
   position: absolute;
@@ -29,7 +34,7 @@
   font-size: 0.72rem;
   color: var(--ink-faint);
   letter-spacing: 0.1em;
-  clip-path: inset(0 100% 0 0);
+  clip-path: inset(0 100% 0 0); /* GSAP animates in */
 }
 
 .hero-rule {
@@ -38,9 +43,30 @@
   right: 0;
   top: 38%;
   height: 1px;
-  background: var(--border-mid);
+  background: rgba(240, 236, 228, 0.12);
   transform-origin: left center;
-  transform: scaleX(0);
+  transform: scaleX(0); /* GSAP animates in */
+}
+
+/* Legacy alias */
+.hero-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 38%;
+  height: 1px;
+  background: rgba(240, 236, 228, 0.12);
+  transform-origin: left center;
+}
+
+.hero-index {
+  position: absolute;
+  top: 2.5rem;
+  right: 5vw;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.1em;
 }
 
 .hero-content {
@@ -56,7 +82,29 @@
   display: block;
   margin: 0;
   overflow: hidden;
-  clip-path: inset(0 100% 0 0);
+  clip-path: inset(0 100% 0 0); /* GSAP animates in */
+}
+
+/* Legacy aliases */
+.hero-name-line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-name-line--sans {
+  font-family: var(--font-sans);
+  font-size: clamp(3.5rem, 9vw, 9.5rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+
+.hero-name-line--serif {
+  font-family: var(--font-serif);
+  font-size: clamp(3.5rem, 9vw, 9.5rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--ink);
 }
 
 .hero-name-primary {
@@ -75,14 +123,15 @@
   color: var(--ink);
 }
 
+/* Role cycling text — gold per spec */
 .hero-role {
   display: block;
   font-family: var(--font-mono);
   font-size: 0.88rem;
-  color: var(--ink-muted);
+  color: var(--accent);
   letter-spacing: 0.06em;
   margin-bottom: 0.75rem;
-  opacity: 0;
+  opacity: 0; /* GSAP animates in */
 }
 
 .hero-tagline {
@@ -91,7 +140,7 @@
   color: var(--ink-muted);
   margin: 0 0 2rem;
   letter-spacing: -0.01em;
-  opacity: 0;
+  opacity: 0; /* GSAP animates in */
 }
 
 .hero-ctas {
@@ -117,15 +166,15 @@
 
 .btn-primary {
   background: var(--accent);
-  color: #fff;
+  color: #0F0F0D;
   border: 2px solid var(--accent);
 }
 
 .btn-primary:hover {
-  background: #0040cc;
-  border-color: #0040cc;
+  background: #BF9400;
+  border-color: #BF9400;
   transform: scale(1.03);
-  box-shadow: 0 4px 24px rgba(0, 82, 255, 0.35);
+  box-shadow: 0 4px 24px rgba(212, 165, 0, 0.35);
 }
 
 .btn-secondary {
@@ -135,9 +184,9 @@
 }
 
 .btn-secondary:hover {
-  background: var(--ink);
-  color: #fff;
-  border-color: var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-mid);
 }
 
 .hero-scroll {
@@ -166,6 +215,11 @@
 
 @keyframes heroScrollPulse {
   0%, 100% { width: 1.2rem; opacity: 0.4; }
+  50% { width: 2.5rem; opacity: 1; }
+}
+
+@keyframes scrollPulse {
+  0%, 100% { width: 1.5rem; opacity: 0.4; }
   50% { width: 2.5rem; opacity: 1; }
 }
 

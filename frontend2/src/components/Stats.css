@@ -1,8 +1,8 @@
-/* ── Stats / Social Proof ───────────────────────────────────────────── */
+/* ── Stats — Inverted warm gold moment ─────────────────────────────── */
 
 .stats-section {
-  background: var(--ink, #0D0D0D);
-  color: #fff;
+  background: #D4A500;
+  color: #0F0F0D;
   padding: 5rem 0;
 }
 
@@ -10,7 +10,7 @@
 .stats-eyebrow {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: #4d8aff;
+  color: rgba(15, 15, 13, 0.6);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   text-align: center;
@@ -25,39 +25,36 @@
 }
 
 /*
- * Grid table borders:
- * container supplies border-top + border-left (outer frame top/left edges),
- * each item supplies border-right + border-bottom — no nth-child tricks needed,
- * works cleanly at any column count.
+ * Grid table borders: dark lines on gold background.
+ * container supplies border-top + border-left,
+ * each item supplies border-right + border-bottom.
  */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(15, 15, 13, 0.15);
+  border-left: 1px solid rgba(15, 15, 13, 0.15);
 }
 
 /* ── Stat item ──────────────────────────────────────────────────────── */
-
 .stat-item {
   padding: 2.5rem 2rem;
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-right: 1px solid rgba(15, 15, 13, 0.15);
+  border-bottom: 1px solid rgba(15, 15, 13, 0.15);
   transition: background var(--transition);
   cursor: default;
 }
 
 .stat-item:hover {
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(15, 15, 13, 0.06);
 }
 
 /* ── Number ─────────────────────────────────────────────────────────── */
-
 .stat-number {
   font-family: var(--font-sans);
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 700;
-  color: #4d8aff;
+  color: #0F0F0D;
   line-height: 1;
   margin-bottom: 0.6rem;
   display: inline-block;
@@ -67,25 +64,23 @@
 
 .stat-item:hover .stat-number {
   transform: scale(1.05);
-  text-shadow: 0 0 28px rgba(77, 138, 255, 0.55);
+  text-shadow: 0 0 24px rgba(15, 15, 13, 0.2);
 }
 
 /* ── Label ──────────────────────────────────────────────────────────── */
-
 .stat-label {
   font-family: var(--font-sans);
   font-size: 1rem;
   font-weight: 500;
-  color: #ffffff;
+  color: rgba(15, 15, 13, 0.75);
   margin: 0 0 0.35rem;
 }
 
 /* ── Context ────────────────────────────────────────────────────────── */
-
 .stat-context {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(15, 15, 13, 0.55);
   font-style: italic;
   line-height: 1.55;
   margin: 0;
@@ -93,12 +88,12 @@
 }
 
 .stat-item:hover .stat-context {
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(15, 15, 13, 0.75);
 }
 
 /* ── Responsive ─────────────────────────────────────────────────────── */
 
-/* Tablet: 2-col × 3-row */
+/* Tablet: 2-col */
 @media (max-width: 900px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
