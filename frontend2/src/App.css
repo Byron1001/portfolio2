@@ -81,12 +81,12 @@ body {
 
 .section-label {
   font-family:    var(--font-sans);
-  font-size:      1.1rem;
-  font-weight:    700;
+  font-size:      clamp(4rem, 8vw, 10rem);
+  font-weight:    800;
   color:          var(--ink);
-  letter-spacing: -0.01em;
-  margin-bottom:  0.5rem;
-  line-height:    1;
+  letter-spacing: -0.04em;
+  margin-bottom:  0.1rem;
+  line-height:    0.9;
 }
 
 .section-header__label {
