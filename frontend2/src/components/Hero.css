@@ -112,6 +112,7 @@
   transition: all var(--transition);
   cursor: pointer;
   opacity: 0;
+  animation: btnFadeIn 0.5s ease 2s forwards; /* fallback if GSAP fails */
 }
 
 .btn-primary {
@@ -152,6 +153,7 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   opacity: 0;
+  animation: btnFadeIn 0.5s ease 3s forwards; /* fallback if GSAP fails */
 }
 
 .hero-scroll-line {
@@ -165,6 +167,10 @@
 @keyframes heroScrollPulse {
   0%, 100% { width: 1.2rem; opacity: 0.4; }
   50% { width: 2.5rem; opacity: 1; }
+}
+
+@keyframes btnFadeIn {
+  to { opacity: 1; }
 }
 
 @media (max-width: 768px) {

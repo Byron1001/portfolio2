@@ -171,7 +171,7 @@ export default function Hero() {
   const roleIdxRef = useRef(0);
 
   useEffect(() => {
-    const ctaItems = Array.from(ctasRef.current.children);
+    const ctaItems = ctasRef.current ? Array.from(ctasRef.current.children) : [];
 
     const ctx = gsap.context(() => {
       // ── Initial states (prevent flash before animation) ──────────────────

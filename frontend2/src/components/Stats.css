@@ -1,7 +1,8 @@
 /* ── Stats / Social Proof ───────────────────────────────────────────── */
 
 .stats-section {
-  background: var(--ink);
+  background: var(--ink, #0D0D0D);
+  color: #fff;
   padding: 5rem 0;
 }
 

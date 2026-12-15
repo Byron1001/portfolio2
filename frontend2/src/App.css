@@ -29,17 +29,12 @@
 /* =========================================================
    NAVBAR
    ========================================================= */
+/* Navbar layout handled by Navbar.css — these are overridden */
 .navbar {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
+  top: 0; left: 0; right: 0;
   z-index: 100;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.5rem 5vw;
-  transition: background 0.4s ease, border-color 0.4s ease, backdrop-filter 0.4s ease;
+  transition: background var(--transition), border-color var(--transition), backdrop-filter var(--transition);
 }
 
 .navbar--scrolled {
@@ -572,14 +567,6 @@
 }
 
 .exp-list { margin-top: 1rem; }
-
-.exp-item {
-  display: grid;
-  grid-template-columns: 3rem 1fr;
-  gap: 2rem;
-  padding: 3rem 0;
-  border-top: 1px solid var(--border);
-}
 
 .exp-item:last-child { border-bottom: 1px solid var(--border); }
 

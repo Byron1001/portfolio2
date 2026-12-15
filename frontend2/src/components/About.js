@@ -7,7 +7,7 @@ import './About.css';
 const STATS = [
   { value: 1, suffix: '+', label: 'Years at EY' },
   { value: 5, suffix: '+', label: 'AI Projects Shipped' },
-  { value: 3, suffix: '',  label: 'Enterprise Clients' },
+  { value: 3, suffix: '+', label: 'AI Systems in Production' },
 ];
 
 export default function About() {
@@ -29,6 +29,7 @@ export default function About() {
           opacity: 1,
           duration: 1,
           ease: 'power3.out',
+          immediateRender: false, // don't set opacity:0 on mount — stays visible if trigger never fires
           scrollTrigger: {
             trigger: statementRef.current,
             start: 'top 82%',
@@ -99,7 +100,9 @@ export default function About() {
 
     }, sectionRef);
 
-    return () => ctx.revert();
+    // Re-evaluate trigger positions after layout settles (handles hash/direct navigation)
+    const rafId = requestAnimationFrame(() => ScrollTrigger.refresh());
+    return () => { cancelAnimationFrame(rafId); ctx.revert(); };
   }, []);
 
   return (

@@ -65,7 +65,7 @@ export default function Stats() {
   }, []);
 
   return (
-    <section className="stats-section" ref={sectionRef} aria-label="Key metrics">
+    <section className="stats-section" id="stats" ref={sectionRef} aria-label="Key metrics">
       <p className="stats-eyebrow">By the numbers</p>
       <div className="stats-container">
         <div className="stats-grid">
