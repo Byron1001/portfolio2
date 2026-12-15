@@ -1,18 +1,15 @@
-/* Skills — Dark cards, gold hover, project hover-dim */
-
 .skills {
   padding: var(--section-pad);
   border-top: 1px solid var(--border);
-  background: var(--bg-alt);
+  background: var(--bg);
 }
 
 .skills-intro {
-  font-family: var(--font-serif);
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 1.05rem;
   color: var(--ink-muted);
   margin-bottom: 3rem;
-  max-width: 520px;
 }
 
 .skills-grid {
@@ -23,36 +20,20 @@
 }
 
 .skill-card {
-  /* Outer shell */
   background: var(--surface);
   padding: 2rem;
   border: 1px solid transparent;
   transition: border-color 0.4s cubic-bezier(0.32, 0.72, 0, 1),
-              box-shadow 0.4s cubic-bezier(0.32, 0.72, 0, 1),
-              background 0.4s cubic-bezier(0.32, 0.72, 0, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.skill-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--accent-soft);
-  opacity: 0;
-  transition: opacity 0.4s cubic-bezier(0.32, 0.72, 0, 1);
-  pointer-events: none;
+              box-shadow 0.4s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .skill-card:hover {
   border-color: var(--accent-mid);
-  box-shadow: 0 0 32px rgba(212, 165, 0, 0.08), 0 0 0 1px rgba(212,165,0,0.08) inset;
+  box-shadow: 0 4px 24px rgba(0, 82, 255, 0.08);
 }
 
-.skill-card:hover::before { opacity: 1; }
-
 .skill-card-title {
-  font-family: var(--font-mono);
+  font-family: monospace;
   font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -61,7 +42,9 @@
   transition: color 0.4s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
-.skill-card:hover .skill-card-title { color: var(--accent); }
+.skill-card:hover .skill-card-title {
+  color: var(--accent);
+}
 
 .skill-items {
   display: flex;
@@ -70,17 +53,19 @@
 }
 
 .skill-tag {
-  font-family: var(--font-mono);
+  font-family: monospace;
   font-size: 0.75rem;
   color: var(--ink-muted);
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--border);
   background: var(--bg);
-  letter-spacing: 0.02em;
-  transition: transform 0.3s cubic-bezier(0.32, 0.72, 0, 1),
-              box-shadow 0.3s cubic-bezier(0.32, 0.72, 0, 1),
-              border-color 0.3s cubic-bezier(0.32, 0.72, 0, 1),
-              color 0.3s cubic-bezier(0.32, 0.72, 0, 1);
+  transition: border-color 0.4s cubic-bezier(0.32, 0.72, 0, 1),
+              color 0.4s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.skill-tag:hover {
+  border-color: var(--border-mid);
+  color: var(--ink);
 }
 
 .skill-tag--primary {
@@ -90,15 +75,12 @@
 }
 
 .skill-tag--primary:hover {
-  transform: scale(1.06);
-  box-shadow: 0 2px 12px rgba(212, 165, 0, 0.25);
-}
-
-.skill-tag:not(.skill-tag--primary):hover {
-  border-color: var(--border-mid);
-  color: var(--ink);
+  transform: scale(1.05);
+  box-shadow: 0 2px 12px rgba(0, 82, 255, 0.2);
 }
 
 @media (max-width: 768px) {
-  .skills-grid { grid-template-columns: 1fr; }
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
 }

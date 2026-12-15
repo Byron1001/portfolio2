@@ -1,120 +1,79 @@
-/* ── Stats — Inverted warm gold moment ─────────────────────────────── */
-
+/* ── Stats — inverted dark section ─────────────────────── */
 .stats-section {
-  background: #D4A500;
-  color: #0F0F0D;
-  padding: 5rem 0;
+  background: #0D0D0D;
+  padding: 5rem 5vw;
 }
 
-/* Eyebrow label */
 .stats-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: rgba(15, 15, 13, 0.6);
-  letter-spacing: 0.12em;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  color: rgba(237, 233, 224, 0.4);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  text-align: center;
-  margin: 0 0 3rem;
+  margin-bottom: 2.5rem;
 }
 
-/* Max-width wrapper */
-.stats-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 2rem;
-}
-
-/*
- * Grid table borders: dark lines on gold background.
- * container supplies border-top + border-left,
- * each item supplies border-right + border-bottom.
- */
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(15, 15, 13, 0.15);
-  border-left: 1px solid rgba(15, 15, 13, 0.15);
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.06);
 }
 
-/* ── Stat item ──────────────────────────────────────────────────────── */
 .stat-item {
-  padding: 2.5rem 2rem;
-  border-right: 1px solid rgba(15, 15, 13, 0.15);
-  border-bottom: 1px solid rgba(15, 15, 13, 0.15);
-  transition: background var(--transition);
-  cursor: default;
+  background: #0D0D0D;
+  padding: 2.25rem 2rem;
+  transition: background 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .stat-item:hover {
-  background: rgba(15, 15, 13, 0.06);
+  background: #111111;
 }
 
-/* ── Number ─────────────────────────────────────────────────────────── */
 .stat-number {
-  font-family: var(--font-sans);
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-family: var(--font-sans, sans-serif);
+  font-size: clamp(2.25rem, 4.5vw, 3.75rem);
   font-weight: 700;
-  color: #0F0F0D;
+  letter-spacing: -0.04em;
+  color: #4D88FF;
   line-height: 1;
-  margin-bottom: 0.6rem;
-  display: inline-block;
-  transform-origin: left center;
-  transition: transform var(--transition), text-shadow var(--transition);
+  margin-bottom: 0.5rem;
+  transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .stat-item:hover .stat-number {
-  transform: scale(1.05);
-  text-shadow: 0 0 24px rgba(15, 15, 13, 0.2);
+  transform: scale(1.04);
 }
 
-/* ── Label ──────────────────────────────────────────────────────────── */
 .stat-label {
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  font-weight: 500;
-  color: rgba(15, 15, 13, 0.75);
-  margin: 0 0 0.35rem;
+  font-family: var(--font-sans, sans-serif);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: rgba(237, 233, 224, 0.75);
+  margin-bottom: 0.3rem;
 }
 
-/* ── Context ────────────────────────────────────────────────────────── */
 .stat-context {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: rgba(15, 15, 13, 0.55);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.68rem;
+  color: rgba(237, 233, 224, 0.35);
   font-style: italic;
-  line-height: 1.55;
-  margin: 0;
-  transition: color var(--transition);
+  line-height: 1.5;
 }
 
-.stat-item:hover .stat-context {
-  color: rgba(15, 15, 13, 0.75);
-}
-
-/* ── Responsive ─────────────────────────────────────────────────────── */
-
-/* Tablet: 2-col */
+/* ── Responsive ─────────────────────────────────────────── */
 @media (max-width: 900px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Mobile: 1-col */
-@media (max-width: 600px) {
-  .stats-section {
-    padding: 3.5rem 0;
-  }
-
-  .stats-container {
-    padding: 0 1.25rem;
-  }
-
+@media (max-width: 480px) {
   .stats-grid {
     grid-template-columns: 1fr;
   }
 
   .stat-item {
-    padding: 2rem 1.25rem;
+    padding: 2rem 1.5rem;
   }
 }

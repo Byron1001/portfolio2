@@ -88,7 +88,7 @@ export default function Navbar() {
 
           {/* CTA + hamburger */}
           <div className="navbar__right">
-            <a href="#proposal" className="navbar__cta">
+            <a href="#contact" className="navbar__cta">
               Start a Project
             </a>
             <button

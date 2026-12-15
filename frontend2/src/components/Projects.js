@@ -161,6 +161,54 @@ const PROJECTS = [
     image: null,
     badge: 'Live',
   },
+  {
+    id: '14',
+    name: 'Mastercard Future Advisors Challenge 2026',
+    year: '2026',
+    description:
+      'Competed in Mastercard Future Advisors Challenge (MFAC 2026). Designed "PULSE" — a Gen Z banking product for Priceless Bank to grow from 80k → 500k users in 5 years. Built a full working Next.js demo app with eKYC flow, spending advisor, savings buckets, and admin KPI dashboard.',
+    metric: 'Competition · 500k Target',
+    tags: ['Next.js', 'TypeScript', 'Strategy', 'FinTech', 'Mastercard'],
+    link: 'https://github.com/Byron1001',
+    image: null,
+    badge: 'Competition',
+  },
+  {
+    id: '15',
+    name: 'EY AI & Data Challenge 2026',
+    year: '2026',
+    description:
+      'EY Open Science Data Challenge 2026 — predicted 3 water quality parameters (Total Alkalinity, Electrical Conductance, Dissolved Reactive Phosphorus) for South African rivers using Landsat-8, Sentinel-2, and TerraClimate satellite data. Engineered multi-buffer extraction strategy (50m–10,000m) for optimal spatial features.',
+    metric: 'Satellite ML · 3 Parameters',
+    tags: ['Python', 'Random Forest', 'Satellite Data', 'GIS', 'Planetary Computer'],
+    link: 'https://github.com/Byron1001',
+    image: '/images/projects/eyodc26.png',
+    badge: 'Competition',
+  },
+  {
+    id: '16',
+    name: 'Anti-Poaching iOS App + Research Paper',
+    year: '2024',
+    description:
+      'Built a real-time wildlife anti-poaching detection iOS app (Swift + CoreML + YOLO) that labels detected "person" as "Poacher" with confidence score. Accompanied by a research paper: "Comparative Evaluation of Deep Learning Models for African Wildlife Detection Toward Sustainable Anti-Poaching Surveillance".',
+    metric: 'iOS App + Paper',
+    tags: ['Swift', 'CoreML', 'YOLOv8', 'iOS', 'PyTorch'],
+    link: 'https://github.com/Byron1001/AI-techniques',
+    image: null,
+    badge: 'Research',
+  },
+  {
+    id: '17',
+    name: 'Brain MRI Explainable AI',
+    year: '2026',
+    description:
+      'Explainable AI pipeline for brain tumor classification (glioma, meningioma, pituitary, no tumor) on 800+ MRI images. Applied LIME, SHAP (global + local + waterfall), counterfactual explanations, and XGBoost interpretable models to make the model\'s decisions auditable and trustworthy.',
+    metric: 'XAI · 4-class MRI',
+    tags: ['Python', 'SHAP', 'LIME', 'XGBoost', 'Medical Imaging'],
+    link: 'https://github.com/Byron1001',
+    image: null,
+    badge: 'Research',
+  },
 ];
 
 function ChevronIcon({ className }) {
