@@ -40,7 +40,7 @@ const PROJECTS = [
     metric: '91.7% detection',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
     link: 'https://github.com/Byron1001',
-    image: `${process.env.PUBLIC_URL}/images/projects/doctrust-pipeline.png`,
+    image: `${process.env.PUBLIC_URL}/images/projects/doctrust-slide.png`,
     badge: 'Master\'s Thesis',
   },
   {
@@ -131,7 +131,7 @@ const PROJECTS = [
     metric: 'Competition entry',
     tags: ['Python', 'LSTM', 'Prophet', 'ARIMA', 'Pandas'],
     link: 'https://github.com/Byron1001',
-    image: null,
+    image: `${process.env.PUBLIC_URL}/images/projects/datathon-slide.png`,
     badge: 'Competition',
   },
   {

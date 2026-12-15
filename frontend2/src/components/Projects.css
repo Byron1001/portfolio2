@@ -208,19 +208,24 @@
 
 .project-image-wrap {
   width: 100%;
-  margin-top: 1.25rem;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
 }
 
 .project-image {
   width: 100%;
-  max-height: 480px;
-  object-fit: cover;
-  object-position: top;
-  border: 1px solid var(--border);
-  border-radius: 4px;
+  height: auto;
+  max-width: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
   opacity: 0.9;
   transition: opacity 0.3s ease;
-  display: block;
 }
 .project-row.is-open .project-image { opacity: 1; }
 
