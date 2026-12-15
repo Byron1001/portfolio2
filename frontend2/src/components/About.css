@@ -101,11 +101,19 @@
   line-height: 1.75;
 }
 
+/* Tags */
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 /* Link row */
 .about-links {
   display: flex;
   flex-wrap: wrap;
   gap: 1.25rem;
+  margin-top: 1rem;
 }
 
 .about-link {
@@ -117,6 +125,7 @@
               transform 0.25s cubic-bezier(0.32, 0.72, 0, 1);
   display: inline-flex;
   align-items: center;
+  gap: 0.4rem;
   min-height: 44px;
 }
 

@@ -112,7 +112,7 @@
 .hero-cta {
   display:     flex;
   align-items: center;
-  gap:         1rem;
+  gap:         1.25rem;
   flex-wrap:   wrap;
 }
 
@@ -245,12 +245,6 @@
     width:     100%;
   }
 
-  .btn-primary,
-  .btn-secondary {
-    width:           100%;
-    justify-content: center;
-  }
-
   .hero-scroll {
     bottom: 1.5rem;
     right:  5vw;
@@ -264,5 +258,11 @@
 
   .hero-name {
     margin-bottom: 1.5rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width:           100%;
+    justify-content: center;
   }
 }
