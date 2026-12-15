@@ -4,7 +4,7 @@ import { gsap } from 'gsap';
 import './Experience.css';
 
 
-const I = '/images/icons/';
+const I = `${process.env.PUBLIC_URL}/images/icons/`;
 
 const EXPERIENCES = [
   {

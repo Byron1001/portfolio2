@@ -14,7 +14,7 @@ const PROJECTS = [
     metric: 'Fused 0.917',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV', 'Qwen2.5-VL'],
     link: 'https://github.com/Byron1001/DocTrustAI',
-    image: '/images/projects/doctrust.png',
+    image: `${process.env.PUBLIC_URL}/images/projects/doctrust.png`,
     badge: 'Master\'s Thesis',
   },
   {
@@ -50,7 +50,7 @@ const PROJECTS = [
     metric: '70k+ downloads',
     tags: ['HuggingFace', 'ONNX', 'Next.js', 'FastAPI', 'SHAP'],
     link: 'https://github.com/Byron1001/DietHub-NLP',
-    image: '/images/projects/diethub.png',
+    image: `${process.env.PUBLIC_URL}/images/projects/diethub.png`,
     badge: 'Full-Stack',
   },
   {
@@ -146,7 +146,7 @@ const PROJECTS = [
     metric: 'Live PWA',
     tags: ['Vanilla JS', 'PWA', 'GitHub Actions', 'Service Worker'],
     link: 'https://github.com/Byron1001/reFood',
-    image: '/images/projects/refood.png',
+    image: `${process.env.PUBLIC_URL}/images/projects/refood.png`,
     badge: 'Live',
   },
   {
@@ -182,7 +182,7 @@ const PROJECTS = [
     metric: 'Satellite ML · 3 Parameters',
     tags: ['Python', 'Random Forest', 'Satellite Data', 'GIS', 'Planetary Computer'],
     link: 'https://github.com/Byron1001',
-    image: '/images/projects/eyodc26.png',
+    image: `${process.env.PUBLIC_URL}/images/projects/eyodc26.png`,
     badge: 'Competition',
   },
   {

@@ -3,7 +3,7 @@ import { gsap } from 'gsap';
 
 import './Skills.css';
 
-const I = '/images/icons/';
+const I = `${process.env.PUBLIC_URL}/images/icons/`;
 
 const SKILLS = [
   {
