@@ -211,19 +211,19 @@
   margin-top: 1.5rem;
   display: flex;
   justify-content: center;
+  align-items: flex-start;
   background: var(--bg-alt);
   border: 1px solid var(--border);
   border-radius: 4px;
-  overflow: hidden;
+  padding: 1.5rem;
 }
 
 .project-image {
-  width: 100%;
+  max-width: 80%;
+  width: auto;
   height: auto;
-  max-width: 100%;
   display: block;
   object-fit: contain;
-  object-position: center;
   opacity: 0.9;
   transition: opacity 0.3s ease;
 }

@@ -33,10 +33,10 @@ export default function Contact() {
     <section className="contact-section" id="contact" ref={sectionRef}>
       <div className="contact-inner">
 
-        {/* Label */}
-        <div className="contact-label">
-          <span className="contact-num">05</span>
-          <span className="contact-label-text">Let's Talk</span>
+        {/* Header — matches all section headers */}
+        <div className="section-header contact-header">
+          <span className="section-index">05</span>
+          <span className="section-label">Let's Talk</span>
           <span className="contact-status">
             <span className="contact-status-dot" aria-hidden="true" />
             Available for projects

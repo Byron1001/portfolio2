@@ -8,29 +8,13 @@
 
 .contact-inner { max-width: 1200px; }
 
-/* Label row */
-.contact-label {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 3rem;
+/* contact-label replaced by global .section-header */
+
+.contact-header {
+  align-items: flex-end;
   flex-wrap: wrap;
-}
-
-.contact-num {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--accent);
-  letter-spacing: 0.1em;
-  opacity: 0.7;
-}
-
-.contact-label-text {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--ink-faint);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  gap: 0.6rem;
+  margin-bottom: 3rem;
 }
 
 .contact-status {
