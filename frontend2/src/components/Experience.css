@@ -82,6 +82,26 @@
   margin-bottom: 2.5rem;
 }
 
+.exp-number {
+  font-family: var(--font-sans);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.06em;
+  opacity: 0.25;
+  user-select: none;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.exp-title {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
 /* Badge (e.g. "Current") */
 .exp-badge {
   font-family: var(--font-mono, monospace);
