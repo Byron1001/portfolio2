@@ -119,6 +119,20 @@ export default function About() {
             AI Engineer, Ernst &amp; Young.<br />
             <em>Five years. Research cited. Products live.</em>
           </p>
+          <div className="about-orgs">
+            <div className="about-org">
+              <img src={`${process.env.PUBLIC_URL}/images/icons/ey.svg`} alt="Ernst &amp; Young" className="about-org-logo" />
+              <span className="about-org-name">Ernst &amp; Young</span>
+            </div>
+            <div className="about-org">
+              <img src={`${process.env.PUBLIC_URL}/images/icons/um_clean.svg`} alt="Universiti Malaya" className="about-org-logo" />
+              <span className="about-org-name">Universiti Malaya</span>
+            </div>
+            <div className="about-org">
+              <img src={`${process.env.PUBLIC_URL}/images/icons/apu_clean.svg`} alt="Asia Pacific University" className="about-org-logo" />
+              <span className="about-org-name">Asia Pacific Univ.</span>
+            </div>
+          </div>
         </div>
 
         {/* Right: photo + content stack */}

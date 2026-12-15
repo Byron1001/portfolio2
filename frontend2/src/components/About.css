@@ -144,6 +144,35 @@
   opacity: 0.8;
 }
 
+/* Org logos below statement */
+.about-orgs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 3.5rem;
+}
+
+.about-org {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about-org-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.about-org-name {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  letter-spacing: -0.01em;
+}
+
 /* ── Mobile ─────────────────────────────────────────────── */
 @media (max-width: 768px) {
   .about-body {

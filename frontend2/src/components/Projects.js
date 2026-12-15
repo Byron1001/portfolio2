@@ -23,9 +23,16 @@ const TAG_ICONS = {
   'Mastercard':     'mastercard',
 };
 
+const TABS = [
+  { id: 'experience', label: 'Experience' },
+  { id: 'research',   label: 'Research & Publication' },
+  { id: 'other',      label: 'Other' },
+];
+
 const PROJECTS = [
   {
     id: '01',
+    category: 'research',
     name: 'DocTrustAI',
     year: '2025–2026',
     description:
@@ -38,6 +45,7 @@ const PROJECTS = [
   },
   {
     id: '02',
+    category: 'research',
     name: 'Depression NLP Dataset',
     year: '2022',
     description:
@@ -50,6 +58,7 @@ const PROJECTS = [
   },
   {
     id: '03',
+    category: 'research',
     name: 'RSNA Abdominal Trauma Detection',
     year: '2023',
     description:
@@ -62,6 +71,7 @@ const PROJECTS = [
   },
   {
     id: '04',
+    category: 'experience',
     name: 'DietHub-NLP',
     year: '2024',
     description:
@@ -74,6 +84,7 @@ const PROJECTS = [
   },
   {
     id: '05',
+    category: 'other',
     name: 'UHI Index · EY Challenge',
     year: '2025',
     description:
@@ -86,6 +97,7 @@ const PROJECTS = [
   },
   {
     id: '06',
+    category: 'research',
     name: 'AI Object Detection Benchmark',
     year: '2024',
     description:
@@ -98,6 +110,7 @@ const PROJECTS = [
   },
   {
     id: '07',
+    category: 'research',
     name: 'PMC-VQA',
     year: '2023',
     description:
@@ -110,6 +123,7 @@ const PROJECTS = [
   },
   {
     id: '08',
+    category: 'other',
     name: 'UM Datathon · Financial ML',
     year: '2024',
     description:
@@ -122,6 +136,7 @@ const PROJECTS = [
   },
   {
     id: '09',
+    category: 'experience',
     name: 'NextShore',
     year: '2024',
     description:
@@ -135,6 +150,7 @@ const PROJECTS = [
   },
   {
     id: '10',
+    category: 'experience',
     name: 'Double Brain Creative',
     year: '2025',
     description:
@@ -149,6 +165,7 @@ const PROJECTS = [
 
   {
     id: '11',
+    category: 'experience',
     name: 'reFood',
     year: '2024',
     description:
@@ -161,6 +178,7 @@ const PROJECTS = [
   },
   {
     id: '12',
+    category: 'experience',
     name: 'doof.',
     year: '2024',
     description:
@@ -174,6 +192,7 @@ const PROJECTS = [
   },
   {
     id: '13',
+    category: 'other',
     name: 'Mastercard Future Advisors Challenge 2026',
     year: '2026',
     description:
@@ -186,6 +205,7 @@ const PROJECTS = [
   },
   {
     id: '14',
+    category: 'other',
     name: 'EY AI & Data Challenge 2026',
     year: '2026',
     description:
@@ -198,18 +218,20 @@ const PROJECTS = [
   },
   {
     id: '15',
+    category: 'research',
     name: 'Anti-Poaching iOS App + Research Paper',
     year: '2024',
     description:
       'Built a real-time iOS app that uses AI to detect potential poachers from wildlife camera footage. Also published a research paper comparing four different AI detection models.',
     metric: 'iOS app · Research',
     tags: ['Swift', 'CoreML', 'YOLOv8', 'iOS', 'PyTorch'],
-    link: 'https://github.com/Byron1001/AI-techniques',
+    link: 'https://doi.org/10.1109/iCoMET69771.2026.11591850',
     image: null,
-    badge: 'Research',
+    badge: 'IEEE 2026',
   },
   {
     id: '16',
+    category: 'research',
     name: 'Brain MRI Explainable AI',
     year: '2026',
     description:
@@ -245,6 +267,7 @@ function ChevronIcon({ className }) {
 
 export default function Projects() {
   const [openId, setOpenId] = useState(null);
+  const [tab, setTab] = useState('experience');
   const sectionRef = useRef(null);
   const rowRefs = useRef([]);
 
@@ -278,16 +301,36 @@ export default function Projects() {
   }, []);
 
   const toggle = (id) => setOpenId((prev) => (prev === id ? null : id));
+  const visible = PROJECTS.filter((p) => p.category === tab);
 
   return (
     <section className="projects-section" id="projects" ref={sectionRef}>
       <header className="projects-header">
         <span className="projects-index">04</span>
-        <h2 className="projects-title">Work</h2>
+        <h2 className="projects-title">
+          {TABS.find((t) => t.id === tab)?.label}
+        </h2>
       </header>
 
+      <div className="projects-tabs" role="tablist" aria-label="Project categories">
+        {TABS.map((t) => (
+          <button
+            key={t.id}
+            role="tab"
+            aria-selected={tab === t.id}
+            className={`projects-tab${tab === t.id ? ' is-active' : ''}`}
+            onClick={() => { setTab(t.id); setOpenId(null); }}
+          >
+            {t.label}
+            <span className="projects-tab-count">
+              {PROJECTS.filter((p) => p.category === t.id).length}
+            </span>
+          </button>
+        ))}
+      </div>
+
       <div className="projects-list">
-        {PROJECTS.map((project, i) => {
+        {visible.map((project, i) => {
           const isOpen = openId === project.id;
           const badgeKey = project.badge.toLowerCase().replace(/[\s-]+/g, '');
 
@@ -356,7 +399,9 @@ export default function Projects() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      → View on GitHub
+                      {project.badge === 'IEEE 2026' || project.badge === 'IEEE Published' || project.category === 'research'
+                        ? '→ View Paper / Repo ↗'
+                        : '→ View on GitHub'}
                     </a>
                     {project.liveUrl && (
                       <a
