@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Stats.css';
 
 
@@ -50,40 +49,33 @@ export default function Stats() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      const items = gsap.utils.toArray('.stat-item', sectionRef.current);
-      gsap.set(items, { opacity: 0, y: 24 });
+      // Fade in items (time-based, quick)
+      gsap.from(numRefs.current, {
+        opacity: 0,
+        y: 20,
+        duration: 0.5,
+        stagger: 0.08,
+        ease: 'power2.out',
+        scrollTrigger: { trigger: sectionRef.current, start: 'top 80%', once: true },
+      });
 
-      ScrollTrigger.create({
-        trigger: sectionRef.current,
-        start: 'top 85%',
-        once: true,
-        onEnter() {
-          // Fade in staggered first
-          gsap.to(items, {
-            opacity: 1,
-            y: 0,
-            duration: 0.55,
-            stagger: 0.08,
-            ease: 'power2.out',
-          });
-
-          // Count up each number, staggered to match fade-in
-          STATS.forEach((stat, i) => {
+      // Scrub numbers to scroll position
+      STATS.forEach((stat, i) => {
+        const proxy = { val: 0 };
+        gsap.to(proxy, {
+          val: stat.value,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: 'top 85%',
+            end: 'bottom 30%',
+            scrub: 1.5,
+          },
+          onUpdate: () => {
             const el = numRefs.current[i];
-            if (!el) return;
-            const proxy = { val: 0 };
-            gsap.to(proxy, {
-              val: stat.value,
-              duration: 1.5,
-              delay: i * 0.08,
-              ease: 'power2.out',
-              onUpdate() {
-                el.textContent =
-                  stat.prefix + fmt(proxy.val, stat.decimals) + stat.suffix;
-              },
-            });
-          });
-        },
+            if (el) el.textContent = stat.prefix + fmt(proxy.val, stat.decimals) + stat.suffix;
+          },
+        });
       });
     }, sectionRef);
 

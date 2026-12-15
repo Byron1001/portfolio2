@@ -95,13 +95,23 @@ export default function Skills() {
         scrollTrigger: { trigger: '.skills-intro', start: 'top 85%' },
       });
 
-      gsap.from('.skill-card', {
-        opacity: 0,
-        y: 20,
-        duration: 0.55,
-        stagger: 0.08,
-        ease: 'power2.out',
-        scrollTrigger: { trigger: '.skills-grid', start: 'top 80%' },
+      // Scrub each card in as it enters the viewport
+      const cards = skillsRef.current?.querySelectorAll('.skill-card');
+      cards?.forEach((card) => {
+        gsap.fromTo(card,
+          { opacity: 0, y: 24 },
+          {
+            opacity: 1,
+            y: 0,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: card,
+              start: 'top 90%',
+              end: 'top 55%',
+              scrub: 0.8,
+            },
+          }
+        );
       });
 
       gsap.from('.skill-tag', {

@@ -168,6 +168,7 @@ export default function Hero() {
   const ctasRef    = useRef(null);
   const scrollRef  = useRef(null);
   const roleIdxRef = useRef(0);
+  const isScrollingRef = useRef(false);
 
   useEffect(() => {
     const ctaItems = ctasRef.current ? Array.from(ctasRef.current.children) : [];
@@ -224,10 +225,39 @@ export default function Hero() {
         .to(scrollRef.current, {
           opacity: 1, duration: 0.5, ease: 'power2.out',
         }, '-=0.3');
+
+      // ── Scrollytelling: pin hero + chapter transitions ─────────────────
+      const chapters = [
+        'AI Engineer · Ernst & Young Malaysia',
+        'Researcher · Universiti Malaya',
+        'Available for Projects · KL, Malaysia',
+      ];
+
+      const storyTl = gsap.timeline({
+        scrollTrigger: {
+          trigger: heroRef.current,
+          start: 'bottom bottom',
+          end: '+=400',
+          pin: true,
+          pinSpacing: true,
+          scrub: 0.6,
+          anticipatePin: 1,
+          onToggle: (self) => { isScrollingRef.current = self.isActive; },
+        },
+      });
+
+      storyTl
+        .to(roleRef.current, { opacity: 0, y: -10, duration: 0.5 })
+        .call(() => { if (roleRef.current) roleRef.current.textContent = chapters[1]; })
+        .to(roleRef.current, { opacity: 1, y: 0, duration: 0.5 })
+        .to(roleRef.current, { opacity: 0, y: -10, duration: 0.5 }, '+=0.5')
+        .call(() => { if (roleRef.current) roleRef.current.textContent = chapters[2]; })
+        .to(roleRef.current, { opacity: 1, y: 0, duration: 0.5 });
     }, heroRef);
 
     // ── Role cycling (every 3s, clip-path wipe swap) ──────────────────────
     const cycleRole = () => {
+      if (isScrollingRef.current) return; // skip while hero is pinned
       const nextIdx = (roleIdxRef.current + 1) % ROLES.length;
       roleIdxRef.current = nextIdx;
 

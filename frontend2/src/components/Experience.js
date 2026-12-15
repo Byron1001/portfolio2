@@ -86,32 +86,40 @@ export default function Experience() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Spine draws downward on scroll
-      gsap.from(spineRef.current, {
-        scaleY: 0,
-        duration: 0.8,
-        ease: 'power2.out',
-        scrollTrigger: {
-          trigger: spineRef.current,
-          start: 'top 80%',
-          once: true,
-        },
-      });
+      // Spine draws downward scrubbed to scroll
+      gsap.fromTo(spineRef.current,
+        { scaleY: 0 },
+        {
+          scaleY: 1,
+          ease: 'none',
+          transformOrigin: 'top center',
+          scrollTrigger: {
+            trigger: spineRef.current,
+            start: 'top 70%',
+            end: 'bottom 70%',
+            scrub: 1,
+          },
+        }
+      );
 
       const items = itemsRef.current.filter(Boolean);
       if (items.length) {
-        // Items slide in staggered from left
-        gsap.from(items, {
-          x: -20,
-          opacity: 0,
-          duration: 0.6,
-          stagger: 0.15,
-          ease: 'power2.out',
-          scrollTrigger: {
-            trigger: items[0],
-            start: 'top 85%',
-            once: true,
-          },
+        // Items scrub in individually as they enter viewport
+        items.forEach((item) => {
+          gsap.fromTo(item,
+            { opacity: 0, x: -20 },
+            {
+              opacity: 1,
+              x: 0,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: item,
+                start: 'top 85%',
+                end: 'top 50%',
+                scrub: 0.8,
+              },
+            }
+          );
         });
 
         // Tech tags fade in after each parent item
