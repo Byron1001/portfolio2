@@ -6,7 +6,6 @@ const NAV_LINKS = [
   { label: 'Experience', href: '#experience' },
   { label: 'Stack',      href: '#skills'     },
   { label: 'Projects',   href: '#projects'   },
-  { label: "Let's Talk", href: '#contact'    },
 ];
 
 const SECTION_IDS = ['about', 'experience', 'skills', 'projects', 'contact'];
