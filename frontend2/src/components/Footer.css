@@ -50,9 +50,9 @@
 .footer-desc {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.35);
-  line-height: 1.5;
+  font-size: 1.45rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.4;
 }
 
 /* Nav/Social cols */
