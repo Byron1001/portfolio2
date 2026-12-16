@@ -1,7 +1,7 @@
 /* Contact — full-width editorial layout */
 
 .contact-section {
-  padding: 8rem 5vw 6rem;
+  padding: 5rem 5vw 4rem;
   border-top: 1px solid var(--border);
   background: var(--bg-alt);
 }
@@ -54,8 +54,7 @@
   font-style: normal;
   line-height: 1.0;
   color: var(--ink);
-  margin-bottom: 4rem;
-  clip-path: inset(0 100% 0 0);
+  margin-bottom: 2.5rem;
   letter-spacing: -0.02em;
 }
 
@@ -73,7 +72,7 @@
 }
 
 /* Left col */
-.contact-left { opacity: 0; }
+.contact-left { }
 
 .contact-desc {
   font-size: 1.05rem;
@@ -149,7 +148,6 @@
 
 /* Right col */
 .contact-right {
-  opacity: 0;
   display: flex;
   flex-direction: column;
   gap: 1rem;
