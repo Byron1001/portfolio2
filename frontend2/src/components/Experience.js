@@ -126,10 +126,9 @@ export default function Experience() {
 
       const items = itemsRef.current.filter(Boolean);
       if (items.length) {
-        // Items snap in — snap (not scrub) so they reach opacity:1 fully and toggles work
         items.forEach((item) => {
           gsap.fromTo(item,
-            { opacity: 0, x: -20 },
+            { opacity: 0, x: -20, immediateRender: false },
             {
               opacity: 1,
               x: 0,
@@ -137,8 +136,8 @@ export default function Experience() {
               ease: 'power2.out',
               scrollTrigger: {
                 trigger: item,
-                start: 'top 88%',
-                toggleActions: 'play reverse play reverse',
+                start: 'top 90%',
+                once: true,
               },
             }
           );
