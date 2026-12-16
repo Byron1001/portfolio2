@@ -260,6 +260,21 @@ const PROJECTS = [
 
   // ── Other ───────────────────────────────────────────────────────
   {
+    id: 'o00',
+    category: 'other',
+    name: 'APU Google Employment Trend Talk',
+    year: '2024',
+    description:
+      'Organised a career-focused event with 200 attendees featuring Country Managers from Google Malaysia, Awantec and CloudMile as speakers. Led a 30-member team across media, advertising, logistics and emcee to ensure seamless execution. Secured collaboration with GDSC and APAC APU.',
+    metric: '200+ attendees',
+    tags: ['Event Management', 'Leadership'],
+    link: 'https://www.youtube.com/watch?v=5j1NwWzL1sg',
+    doi: null,
+    liveUrl: 'https://www.youtube.com/watch?v=5j1NwWzL1sg',
+    image: `${process.env.PUBLIC_URL}/images/projects/google-talk.jpg`,
+    badge: 'Volunteering',
+  },
+  {
     id: 'o01',
     category: 'other',
     name: 'UHI Index · EY Open Science Challenge',
@@ -480,6 +495,8 @@ export default function Projects() {
                           ? '→ View on HuggingFace ↗'
                           : project.link.includes('researchgate')
                           ? '→ View on ResearchGate ↗'
+                          : project.link.includes('youtube')
+                          ? '→ Watch on YouTube ↗'
                           : '→ View on GitHub ↗'}
                       </a>
                       {project.liveUrl && (
