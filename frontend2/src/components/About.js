@@ -154,13 +154,12 @@ export default function About() {
           </div>
 
           <p className="about-bio">
-            AI Engineer at Ernst &amp; Young Malaysia, building AI products for enterprise clients. AI &amp; Market Research Lead at NextShore. BSc (Hons) in Data Science, Asia Pacific University. Master's candidate at Universiti Malaya.
+            AI Engineer at Ernst &amp; Young Malaysia building AI products for enterprise clients. BSc in Data Science from Asia Pacific University. Master of AI candidate at Universiti Malaya.
           </p>
 
           <div className="about-tags">
             <span className="tag tag--accent">AI Engineer · Ernst &amp; Young</span>
             <span className="tag">MAI · Universiti Malaya</span>
-            <span className="tag">AI Lead · NextShore</span>
             <span className="tag">BSc Data Science · APU</span>
           </div>
 

@@ -37,7 +37,7 @@ const PROJECTS = [
     name: 'DocTrustAI',
     year: '2025–2026',
     description:
-      'Detects if a document — invoice, certificate, or contract — has been tampered with. Uses AI image analysis to flag forgeries automatically, training-free. Master\'s thesis at Universiti Malaya.',
+      'Detects if a document such as an invoice, certificate or contract has been tampered with. Uses AI image analysis to flag forgeries automatically without any training data. Master thesis at Universiti Malaya.',
     metric: '91.7% detection',
     tags: ['Python', 'FastAPI', 'Docker', 'OpenCV'],
     link: 'https://github.com/Byron1001/DocTrustAI',
@@ -52,7 +52,7 @@ const PROJECTS = [
     name: 'Sign Language Recognition & Translation',
     year: '2025',
     description:
-      'Built a real-time bimodal sign language recognition and translation system — combining hand gesture and facial expression AI to translate sign language into text. Published at IEEE ASYU 2025.',
+      'Real-time bimodal sign language recognition and translation combining hand gesture and facial expression AI. Translates sign language into text with 99.95% accuracy. Published at IEEE ASYU 2025.',
     metric: 'IEEE ASYU 2025',
     tags: ['Python', 'PyTorch', 'OpenCV'],
     link: 'https://github.com/Byron1001',
@@ -67,7 +67,7 @@ const PROJECTS = [
     name: 'Anti-Poaching AI · iOS App + IEEE Paper',
     year: '2026',
     description:
-      'Built a real-time iOS app that detects potential poachers from wildlife camera footage. Benchmarked 4 AI detection models (YOLOv8, RT-DETR, EfficientDet, MobileNet) — published as "Comparative Evaluation of Deep Learning Models for Wildlife Detection Toward Sustainable Anti-Poaching Surveillance" at IEEE iCoMET 2026.',
+      'Real-time iOS app that detects potential poachers from wildlife camera footage. Benchmarked 4 AI detection models including YOLOv8 and RT-DETR. Published at IEEE iCoMET 2026.',
     metric: 'IEEE iCoMET 2026',
     tags: ['Swift', 'CoreML', 'YOLOv8', 'PyTorch', 'iOS'],
     link: 'https://github.com/Byron1001/AI-techniques',
@@ -127,7 +127,7 @@ const PROJECTS = [
     name: 'Brain MRI Explainable AI',
     year: '2026',
     description:
-      'Built an AI system that classifies brain tumours from MRI scans and explains WHY it made each decision using SHAP and LIME, so doctors can verify and trust the result.',
+      'An AI system that classifies brain tumours from MRI scans and explains why it made each decision using SHAP and LIME. Built so doctors can verify and trust the result.',
     metric: 'XAI · Medical AI',
     tags: ['Python', 'Scikit-learn'],
     link: 'https://github.com/Byron1001',
@@ -158,7 +158,7 @@ const PROJECTS = [
     name: 'Risk Prediction on Autonomous Vehicles',
     year: '2024',
     description:
-      'Application of risk prediction and decision-making models on autonomous vehicles — covering hazard detection, scenario analysis, and AI-driven decision frameworks for safe autonomous navigation.',
+      'Applied risk prediction and decision-making models to autonomous vehicles. Covers hazard detection, scenario analysis and AI-driven decision frameworks for safe autonomous navigation.',
     metric: 'Published · ResearchGate',
     tags: ['Python'],
     link: 'https://www.researchgate.net/publication/377930972_Application_of_risk_prediction_and_decision_making_on_Autonomous_Vehicles',
@@ -203,7 +203,7 @@ const PROJECTS = [
     name: 'DietHub-NLP',
     year: '2024',
     description:
-      'A nutrition app that reads any recipe URL and predicts the sugar levels of ingredients — using AI that runs entirely in the browser, no server needed.',
+      'Reads any recipe URL and predicts the sugar levels of ingredients using AI that runs entirely in the browser with no server needed.',
     metric: 'Live · ingbetic.vercel.app',
     tags: ['HuggingFace', 'Next.js', 'FastAPI'],
     link: 'https://github.com/aakorry/DietHub-NLP',
@@ -218,7 +218,7 @@ const PROJECTS = [
     name: 'Double Brain Creative',
     year: '2025',
     description:
-      'Built a client website for a Malaysian event management company. The client can update their own content in 30 seconds — no developer needed. Zero monthly cost.',
+      'Built a client website for a Malaysian event management company. The client can update their own content in 30 seconds with no developer needed. Zero monthly cost.',
     metric: 'Live · Client project',
     tags: ['TypeScript'],
     link: 'https://byron1001.github.io/firm-demo/',
@@ -233,7 +233,7 @@ const PROJECTS = [
     name: 'reFood',
     year: '2024',
     description:
-      'A mobile app connecting KL restaurants with customers buying surplus food at half-price — reducing food waste while helping restaurants earn from leftovers. Fully live.',
+      'Connects KL restaurants with customers buying surplus food at half price. Reduces food waste while helping restaurants earn from leftovers. Fully live.',
     metric: 'Live mobile app',
     tags: ['React'],
     link: 'https://byron1001.github.io/reFood/',
@@ -265,7 +265,7 @@ const PROJECTS = [
     name: 'UHI Index · EY Open Science Challenge',
     year: '2025',
     description:
-      'Used satellite imagery to predict urban heat across New York City — 99.7% accurate. Finished Top 3 in Malaysia in the EY Open Science Data Challenge.',
+      'Used satellite imagery to predict urban heat across New York City at 99.7% accuracy. Finished Top 3 in Malaysia at the EY Open Science Data Challenge.',
     metric: 'Top 3 · Malaysia',
     tags: ['Python', 'Scikit-learn'],
     link: 'https://github.com/Byron1001/uhi_index',
