@@ -142,7 +142,7 @@
 }
 
 .project-row.is-open .project-panel {
-  max-height: 300px;
+  max-height: 1200px;
   opacity: 1;
 }
 

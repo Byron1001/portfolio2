@@ -75,10 +75,12 @@ function App() {
           },
         });
 
+        const numOpacity = window.innerWidth <= 768 ? 0.35 : 0.12;
+
         if (numSplit) {
           tl.fromTo(numSplit.chars,
             { opacity: 0 },
-            { opacity: 0.12, duration: 0.1, stagger: 0.1, ease: 'none' },
+            { opacity: numOpacity, duration: 0.1, stagger: 0.1, ease: 'none' },
             0
           );
         }
