@@ -60,8 +60,11 @@ function App() {
         const label = header.querySelector('.section-label, .exp-title, .projects-title');
         if (!num && !label) return;
 
+        // .projects-title changes dynamically with tab — skip char split to avoid React DOM conflict
+        const isProjectsHeader = header.classList.contains('projects-header');
+
         const numSplit   = num   ? splitChars(num)   : null;
-        const labelSplit = label ? splitChars(label) : null;
+        const labelSplit = (!isProjectsHeader && label) ? splitChars(label) : null;
         if (numSplit)   restoreFns.push(numSplit.restore);
         if (labelSplit) restoreFns.push(labelSplit.restore);
 
@@ -89,7 +92,14 @@ function App() {
           tl.fromTo(labelSplit.chars,
             { opacity: 0 },
             { opacity: 1, duration: 0.1, stagger: 0.05, ease: 'none' },
-            numSplit ? 0.3 : 0
+            0.3
+          );
+        } else if (label) {
+          // Simple fade for dynamic labels (projects-title)
+          tl.fromTo(label,
+            { opacity: 0 },
+            { opacity: 1, duration: 0.3, ease: 'none' },
+            0.3
           );
         }
       });
