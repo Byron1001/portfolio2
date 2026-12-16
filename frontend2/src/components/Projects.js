@@ -32,7 +32,7 @@ const TABS = [
 const PROJECTS = [
   // ── Research & Publication ──────────────────────────────────────
   {
-    id: '01',
+    id: 'r01',
     category: 'research',
     name: 'DocTrustAI',
     year: '2025–2026',
@@ -47,7 +47,7 @@ const PROJECTS = [
     badge: "Master's Thesis",
   },
   {
-    id: '02',
+    id: 'r02',
     category: 'research',
     name: 'Sign Language Recognition & Translation',
     year: '2025',
@@ -62,7 +62,7 @@ const PROJECTS = [
     badge: 'IEEE 2025',
   },
   {
-    id: '03',
+    id: 'r03',
     category: 'research',
     name: 'Anti-Poaching AI · iOS App + IEEE Paper',
     year: '2026',
@@ -77,7 +77,7 @@ const PROJECTS = [
     badge: 'IEEE 2026',
   },
   {
-    id: '04',
+    id: 'r04',
     category: 'research',
     name: 'Depression NLP Dataset',
     year: '2022',
@@ -92,7 +92,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '04',
+    id: 'r05',
     category: 'research',
     name: 'RSNA Abdominal Trauma Detection',
     year: '2023',
@@ -107,7 +107,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '05',
+    id: 'r06',
     category: 'research',
     name: 'PMC-VQA',
     year: '2023',
@@ -122,7 +122,7 @@ const PROJECTS = [
     badge: 'Research',
   },
   {
-    id: '06',
+    id: 'r07',
     category: 'research',
     name: 'Brain MRI Explainable AI',
     year: '2026',
@@ -138,7 +138,7 @@ const PROJECTS = [
   },
 
   {
-    id: '07',
+    id: 'r08',
     category: 'research',
     name: 'SkinVibe — Image Recognition App',
     year: '2024',
@@ -153,7 +153,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '08',
+    id: 'r09',
     category: 'research',
     name: 'Risk Prediction on Autonomous Vehicles',
     year: '2024',
@@ -168,7 +168,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '09',
+    id: 'r10',
     category: 'research',
     name: 'CreativeCube — Agile Systems Development',
     year: '2024',
@@ -183,7 +183,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '10',
+    id: 'r11',
     category: 'research',
     name: 'Malaysia Nursing Care & Rehabilitation Centre',
     year: '2022',
@@ -198,7 +198,7 @@ const PROJECTS = [
     badge: 'Published',
   },
   {
-    id: '07',
+    id: 'e01',
     category: 'experience',
     name: 'DietHub-NLP',
     year: '2024',
@@ -213,7 +213,7 @@ const PROJECTS = [
     badge: 'Full-Stack',
   },
   {
-    id: '08',
+    id: 'e02',
     category: 'experience',
     name: 'Double Brain Creative',
     year: '2025',
@@ -228,7 +228,7 @@ const PROJECTS = [
     badge: 'Live',
   },
   {
-    id: '09',
+    id: 'e03',
     category: 'experience',
     name: 'reFood',
     year: '2024',
@@ -243,7 +243,7 @@ const PROJECTS = [
     badge: 'Live',
   },
   {
-    id: '10',
+    id: 'e04',
     category: 'experience',
     name: 'doof.',
     year: '2024',
@@ -260,7 +260,7 @@ const PROJECTS = [
 
   // ── Other ───────────────────────────────────────────────────────
   {
-    id: '11',
+    id: 'o01',
     category: 'other',
     name: 'UHI Index · EY Open Science Challenge',
     year: '2025',
@@ -275,7 +275,7 @@ const PROJECTS = [
     badge: 'Competition',
   },
   {
-    id: '12',
+    id: 'o02',
     category: 'other',
     name: 'UM Datathon · Financial ML',
     year: '2024',
@@ -290,7 +290,7 @@ const PROJECTS = [
     badge: 'Competition',
   },
   {
-    id: '13',
+    id: 'o03',
     category: 'other',
     name: 'Mastercard Future Advisors Challenge 2026',
     year: '2026',
@@ -305,7 +305,7 @@ const PROJECTS = [
     badge: 'Competition',
   },
   {
-    id: '14',
+    id: 'o04',
     category: 'other',
     name: 'EY AI & Data Challenge 2026',
     year: '2026',
