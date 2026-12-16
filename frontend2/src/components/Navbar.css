@@ -27,11 +27,11 @@
   box-shadow:   0 8px 32px rgba(0, 0, 0, 0.08);
 }
 
-/* ─── Inner — 3-col grid: logo | links | cta ────────────────────── */
+/* ─── Inner — logo left | links centre | right ───────────────────── */
 .navbar__inner {
-  display:     grid;
-  grid-template-columns: auto 1fr auto;
+  display:     flex;
   align-items: center;
+  justify-content: space-between;
   height:      100%;
   padding:     0 1.5rem;
   gap:         1rem;
@@ -121,9 +121,10 @@
 
 /* ─── CTA button ─────────────────────────────────────────────────── */
 .navbar__cta {
-  font-family:  var(--font-sans, 'Space Grotesk', sans-serif);
-  font-size:    0.8rem;
+  font-family:  var(--font-mono, 'IBM Plex Mono', monospace);
+  font-size:    0.75rem;
   font-weight:  500;
+  letter-spacing: 0.04em;
   padding:      0.4rem 1.1rem;
   border-radius: 9999px;
   border:        1px solid var(--border-mid, rgba(0, 0, 0, 0.16));
@@ -138,6 +139,7 @@
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  white-space: nowrap;
 }
 
 .navbar__cta:hover {
@@ -153,42 +155,36 @@
 /* ─── Hamburger ──────────────────────────────────────────────────── */
 .navbar__hamburger {
   display:        none;
-  flex-direction: column;
+  align-items:    center;
   justify-content: center;
-  gap:            5px;
-  width:          28px;
-  height:         28px;
-  padding:        2px;
+  width:          40px;
+  height:         40px;
   flex-shrink:    0;
+  color:          var(--ink, #0D0D0D);
+  background:     none;
+  border:         none;
+  cursor:         pointer;
+  margin-left:    auto;
 }
 
-.navbar__hamburger span {
-  display:       block;
-  height:        1.5px;
-  background:    var(--ink, #0D0D0D);
-  border-radius: 9999px;
+.hamburger-icon .hb-line {
   transition:
     transform  0.35s cubic-bezier(0.32, 0.72, 0, 1),
-    opacity    0.25s cubic-bezier(0.32, 0.72, 0, 1),
-    width      0.3s  cubic-bezier(0.32, 0.72, 0, 1);
+    opacity    0.25s cubic-bezier(0.32, 0.72, 0, 1);
+  transform-origin: center;
+  transform-box: fill-box;
 }
 
-.navbar__hamburger span:nth-child(1) { width: 100%; }
-.navbar__hamburger span:nth-child(2) { width: 70%; }
-.navbar__hamburger span:nth-child(3) { width: 85%; }
-
-/* open state — becomes × */
-.navbar__hamburger.hamburger--open span:nth-child(1) {
-  transform: translateY(6.5px) rotate(45deg);
-  width:     100%;
+/* open → × */
+.hamburger--open .hb-line-1 {
+  transform: translateY(5px) rotate(45deg);
 }
-.navbar__hamburger.hamburger--open span:nth-child(2) {
+.hamburger--open .hb-line-2 {
   opacity: 0;
   transform: scaleX(0);
 }
-.navbar__hamburger.hamburger--open span:nth-child(3) {
-  transform: translateY(-6.5px) rotate(-45deg);
-  width:     100%;
+.hamburger--open .hb-line-3 {
+  transform: translateY(-5px) rotate(-45deg);
 }
 
 /* ─── Mobile overlay ─────────────────────────────────────────────── */
@@ -257,6 +253,7 @@
   .navbar__links { display: none; }
   .navbar__cta   { display: none; }
   .navbar__hamburger { display: flex; }
+  .navbar__right { margin-left: auto; }
 }
 
 @media (max-width: 480px) {

@@ -2,11 +2,11 @@ import React, { useEffect, useState } from 'react';
 import './Navbar.css';
 
 const NAV_LINKS = [
-  { label: 'About',    href: '#about'      },
-  { label: 'Work',     href: '#experience' },
-  { label: 'Skills',   href: '#skills'     },
-  { label: 'Projects', href: '#projects'   },
-  { label: 'Contact',  href: '#contact'    },
+  { label: 'Profile',    href: '#about'      },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Stack',      href: '#skills'     },
+  { label: 'Projects',   href: '#projects'   },
+  { label: "Let's Talk", href: '#contact'    },
 ];
 
 const SECTION_IDS = ['about', 'experience', 'skills', 'projects', 'contact'];
@@ -96,9 +96,11 @@ export default function Navbar() {
               aria-label={menuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={menuOpen}
             >
-              <span className="hamburger-bar bar-1" />
-              <span className="hamburger-bar bar-2" />
-              <span className="hamburger-bar bar-3" />
+              <svg className="hamburger-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <line className="hb-line hb-line-1" x1="2" y1="5" x2="18" y2="5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+                <line className="hb-line hb-line-2" x1="2" y1="10" x2="18" y2="10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+                <line className="hb-line hb-line-3" x1="2" y1="15" x2="18" y2="15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+              </svg>
             </button>
           </div>
         </div>
