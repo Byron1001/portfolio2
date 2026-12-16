@@ -51,7 +51,7 @@ export default function Contact() {
           {/* Left — context */}
           <div className="contact-left" ref={leftRef}>
             <p className="contact-desc">
-              Taking on select engagements in enterprise AI, applied research, and full-stack development — the kind that ships to production and holds up under real load. Based in Kuala Lumpur.
+              Enterprise AI, applied research and full-stack builds for organisations that move industries.
             </p>
 
             <div className="contact-info-list">
