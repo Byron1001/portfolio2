@@ -377,7 +377,7 @@ export default function Projects() {
     }, sectionRef);
 
     return () => ctx.revert();
-  }, []);
+  }, [tab]);
 
   const toggle = (id) => setOpenId((prev) => (prev === id ? null : id));
   const visible = PROJECTS.filter((p) => p.category === tab);
@@ -415,7 +415,7 @@ export default function Projects() {
 
           return (
             <div
-              key={project.id}
+              key={`${project.category}-${project.id}`}
               className={`project-row${isOpen ? ' is-open' : ''}`}
               ref={(el) => (rowRefs.current[i] = el)}
             >
