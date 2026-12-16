@@ -41,8 +41,9 @@ function App() {
       el.textContent = '';
       const chars = original.split('').map(char => {
         const s = document.createElement('span');
-        s.style.display = 'inline-block';
-        s.textContent = char === ' ' ? '\u00A0' : char;
+        s.style.display = 'inline';
+        s.style.whiteSpace = 'pre';
+        s.textContent = char;
         el.appendChild(s);
         return s;
       });
@@ -77,15 +78,16 @@ function App() {
         if (numSplit) {
           tl.fromTo(numSplit.chars,
             { opacity: 0 },
-            { opacity: 0.12, duration: 0.12, stagger: 0.12, ease: 'none' }
+            { opacity: 0.12, duration: 0.1, stagger: 0.1, ease: 'none' },
+            0
           );
         }
 
         if (labelSplit) {
           tl.fromTo(labelSplit.chars,
             { opacity: 0 },
-            { opacity: 1, duration: 0.08, stagger: 0.06, ease: 'none' },
-            numSplit ? '<0.4' : 0
+            { opacity: 1, duration: 0.1, stagger: 0.05, ease: 'none' },
+            numSplit ? 0.3 : 0
           );
         }
       });
