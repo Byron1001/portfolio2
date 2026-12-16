@@ -33,37 +33,59 @@ function App() {
     };
   }, []);
 
-  /* ── Section header GSAP reveal ──────────────────────── */
+  /* ── Section header GSAP typing reveal ───────────────── */
   useEffect(() => {
+    // Split element text into individual character spans, return spans + cleanup fn
+    function splitChars(el) {
+      const original = el.textContent;
+      el.textContent = '';
+      const chars = original.split('').map(char => {
+        const s = document.createElement('span');
+        s.style.display = 'inline-block';
+        s.textContent = char === ' ' ? '\u00A0' : char;
+        el.appendChild(s);
+        return s;
+      });
+      return { chars, restore: () => { el.textContent = original; } };
+    }
+
+    const restoreFns = [];
+
     const ctx = gsap.context(() => {
       document.querySelectorAll(
         '.section-header, .exp-header, .projects-header'
       ).forEach((header) => {
         const num   = header.querySelector('.section-index, .exp-number, .projects-index');
         const label = header.querySelector('.section-label, .exp-title, .projects-title');
+        if (!num && !label) return;
+
+        const numSplit   = num   ? splitChars(num)   : null;
+        const labelSplit = label ? splitChars(label) : null;
+        if (numSplit)   restoreFns.push(numSplit.restore);
+        if (labelSplit) restoreFns.push(labelSplit.restore);
 
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger:            header,
             start:              'top 90%',
-            end:                'top 35%',
-            scrub:              0.6,
+            end:                'top 30%',
+            scrub:              0.8,
             invalidateOnRefresh: true,
           },
         });
 
-        if (num) {
-          tl.fromTo(num,
-            { opacity: 0, x: -24 },
-            { opacity: 0.12, x: 0, duration: 0.5, ease: 'none' }
+        if (numSplit) {
+          tl.fromTo(numSplit.chars,
+            { opacity: 0 },
+            { opacity: 0.12, duration: 0.12, stagger: 0.12, ease: 'none' }
           );
         }
 
-        if (label) {
-          tl.fromTo(label,
-            { opacity: 0, y: 22 },
-            { opacity: 1, y: 0, duration: 0.5, ease: 'none' },
-            0.2
+        if (labelSplit) {
+          tl.fromTo(labelSplit.chars,
+            { opacity: 0 },
+            { opacity: 1, duration: 0.08, stagger: 0.06, ease: 'none' },
+            numSplit ? '<0.4' : 0
           );
         }
       });
@@ -79,6 +101,7 @@ function App() {
       clearTimeout(t2);
       window.removeEventListener('load', onLoad);
       ctx.revert();
+      restoreFns.forEach(fn => fn());
     };
   }, []);
 
