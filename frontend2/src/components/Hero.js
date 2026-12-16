@@ -321,7 +321,7 @@ export default function Hero() {
 
         <div className="hero-ctas" ref={ctasRef}>
           <a href="#experience" className="btn-secondary">View Work ↓</a>
-          <a href="#contact"  className="btn-primary"  >Get in touch →</a>
+          <a href="#contact"  className="btn-primary"  >Get in touch ↓</a>
         </div>
       </div>
 
