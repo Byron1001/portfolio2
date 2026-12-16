@@ -224,7 +224,7 @@ const PROJECTS = [
     link: 'https://byron1001.github.io/firm-demo/',
     doi: null,
     liveUrl: 'https://byron1001.github.io/firm-demo/',
-    image: null,
+    image: `${process.env.PUBLIC_URL}/images/projects/doublebrain.png`,
     badge: 'Live',
   },
   {
