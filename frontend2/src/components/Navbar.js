@@ -126,17 +126,15 @@ export default function Navbar() {
               </a>
             </li>
           ))}
-          <li>
-            <a
-              href="#contact"
-              className="navbar__overlay-cta"
-              onClick={close}
-              tabIndex={menuOpen ? 0 : -1}
-            >
-              Start a Project
-            </a>
-          </li>
         </ul>
+        <a
+          href="#contact"
+          className="navbar__overlay-cta"
+          onClick={close}
+          tabIndex={menuOpen ? 0 : -1}
+        >
+          Start a Project
+        </a>
       </div>
     </>
   );
