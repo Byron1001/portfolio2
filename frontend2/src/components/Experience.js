@@ -95,7 +95,7 @@ const EXPERIENCES = [
     current: false,
     highlights: [
       'Graduated with a degree in Data Science covering machine learning, deep learning, data engineering and software systems.',
-      'Final-year project was the Sign Language Recognition and Translation system. Published at IEEE ASYU 2025 achieving 99.95% accuracy using ResNet-LSTM with bimodal hand gesture and facial expression AI.',
+      'Final-year project built a real-time bimodal sign language recognition and translation system achieving 99.95% accuracy using ResNet-LSTM. Published at IEEE ASYU 2025 in Bursa, Turkey and cited 3 times. Addresses communication barriers for the Deaf and Hard-of-Hearing community.',
       'Led Public Relations for the APU Analytics Club managing media, events and sponsorship across a 20-person committee.',
     ],
     stack: ['Python', 'PyTorch', 'TensorFlow', 'SQL', 'Java'],
