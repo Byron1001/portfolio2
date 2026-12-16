@@ -270,10 +270,6 @@
   .project-badges { display: none; }
   .project-panel-inner { grid-template-columns: 1fr; padding-left: 1rem; }
   .project-image-wrap { display: none; }
-  .projects-index,
-  .projects-title {
-    font-size: clamp(2rem, 9vw, 3.5rem);
-  }
 }
 
 /* ── Class aliases for JSX names ─────────────────────── */
@@ -360,4 +356,14 @@
 .projects-tab.is-active .projects-tab-count {
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .projects-index {
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+  }
+  .projects-title {
+    font-size: clamp(1.6rem, 6.5vw, 2.5rem);
+    line-height: 1.1;
+  }
 }
