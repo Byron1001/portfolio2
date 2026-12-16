@@ -95,7 +95,7 @@ const EXPERIENCES = [
     current: false,
     highlights: [
       'Graduated with a degree in Data Science covering machine learning, deep learning, data engineering and software systems.',
-      'Final-year research covered PMC-VQA for medical image Q&A on 227k training pairs and DietHub for NLP nutrition analysis.',
+      'Final-year project was the Sign Language Recognition and Translation system. Published at IEEE ASYU 2025 achieving 99.95% accuracy using ResNet-LSTM with bimodal hand gesture and facial expression AI.',
       'Led Public Relations for the APU Analytics Club managing media, events and sponsorship across a 20-person committee.',
     ],
     stack: ['Python', 'PyTorch', 'TensorFlow', 'SQL', 'Java'],
