@@ -2,17 +2,18 @@ import React from 'react';
 import './Footer.css';
 
 const NAV = [
-  { label: 'About',      href: '#about'      },
+  { label: 'Profile',    href: '#about'      },
   { label: 'Experience', href: '#experience'  },
-  { label: 'Skills',     href: '#skills'      },
+  { label: 'Stack',      href: '#skills'      },
   { label: 'Projects',   href: '#projects'    },
-  { label: 'Contact',    href: '#contact'     },
+  { label: "Let's Talk", href: '#contact'     },
 ];
 
 const SOCIAL = [
-  { label: 'LinkedIn',   href: 'https://www.linkedin.com/in/neaw-aik-ka102802/' },
-  { label: 'GitHub',     href: 'https://github.com/Byron1001'                   },
-  { label: 'HuggingFace',href: 'https://huggingface.co/ziq'                     },
+  { label: 'LinkedIn',      href: 'https://www.linkedin.com/in/neaw-aik-ka102802/' },
+  { label: 'GitHub',        href: 'https://github.com/Byron1001'                   },
+  { label: 'ResearchGate',  href: 'https://www.researchgate.net/profile/Neaw-Aik-Ka' },
+  { label: 'HuggingFace',   href: 'https://huggingface.co/ziq'                     },
 ];
 
 export default function Footer() {
@@ -30,16 +31,18 @@ export default function Footer() {
             <span className="footer-logo">BN</span>
             <p className="footer-tagline">
               AI Engineer · Ernst &amp; Young Malaysia<br />
-              <span className="footer-tagline-sub">Master's Researcher · Universiti Malaya</span>
+              <span className="footer-tagline-sub">
+                Master's Researcher · Universiti Malaya
+              </span>
             </p>
             <p className="footer-desc">
-              Enterprise AI. Research-grade. Production-ready.
+              I build what didn't exist before.
             </p>
           </div>
 
           {/* Navigation */}
           <div className="footer-col">
-            <span className="footer-col-title">Navigation</span>
+            <span className="footer-col-title">Navigate</span>
             <ul className="footer-links">
               {NAV.map(({ label, href }) => (
                 <li key={href}>
@@ -71,7 +74,7 @@ export default function Footer() {
                 aikka1282002@gmail.com
               </a>
               <a href="https://wa.me/60177214871" className="footer-whatsapp" target="_blank" rel="noopener noreferrer">
-                +60 17 7214 871
+                +60 17-7214 871
               </a>
             </div>
           </div>
@@ -92,3 +95,4 @@ export default function Footer() {
     </footer>
   );
 }
+
