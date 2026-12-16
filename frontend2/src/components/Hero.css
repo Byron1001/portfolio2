@@ -110,7 +110,7 @@
 }
 
 /* ─── CTA row ────────────────────────────────────────────────────── */
-.hero-cta {
+.hero-ctas {
   display:     flex;
   align-items: center;
   gap:         3rem;
@@ -235,7 +235,7 @@
     gap:            0.5rem;
   }
 
-  .hero-cta {
+  .hero-ctas {
     flex-direction: column;
     align-items:    stretch;
     gap:            1.5rem;
