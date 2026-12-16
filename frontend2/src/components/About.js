@@ -197,6 +197,14 @@ export default function About() {
               GitHub ↗
             </a>
             <a
+              href="https://huggingface.co/ziq"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-link"
+            >
+              🤗 HuggingFace ↗
+            </a>
+            <a
               href="https://www.linkedin.com/in/neaw-aik-ka102802/overlay/1752095102654/single-media-viewer/?profileId=ACoAADjQUNgB6qId9_196SBo3niJZQnFKhJEbXY"
               target="_blank"
               rel="noopener noreferrer"
