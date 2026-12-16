@@ -24,7 +24,7 @@ const TAG_ICONS = {
 };
 
 const TABS = [
-  { id: 'experience', label: 'Experience' },
+  { id: 'experience', label: 'Past Projects' },
   { id: 'research',   label: 'Research & Publication' },
   { id: 'other',      label: 'Other' },
 ];
