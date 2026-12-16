@@ -270,12 +270,9 @@
   .project-badges { display: none; }
   .project-panel-inner { grid-template-columns: 1fr; padding-left: 1rem; }
   .project-image-wrap { display: none; }
-  .projects-header {
-    overflow: hidden;
-  }
   .projects-index,
   .projects-title {
-    font-size: clamp(2.8rem, 11vw, 5rem);
+    font-size: clamp(2rem, 9vw, 3.5rem);
   }
 }
 
