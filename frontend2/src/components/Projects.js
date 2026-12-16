@@ -478,6 +478,8 @@ export default function Projects() {
                       <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
                         {project.link.includes('huggingface')
                           ? '→ View on HuggingFace ↗'
+                          : project.link.includes('researchgate')
+                          ? '→ View on ResearchGate ↗'
                           : '→ View on GitHub ↗'}
                       </a>
                       {project.liveUrl && (
