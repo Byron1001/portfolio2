@@ -37,10 +37,6 @@ export default function Contact() {
         <div className="section-header contact-header">
           <span className="section-index">05</span>
           <span className="section-label">Let's Talk</span>
-          <span className="contact-status">
-            <span className="contact-status-dot" aria-hidden="true" />
-            Available for projects
-          </span>
         </div>
 
         {/* Heading */}
@@ -55,9 +51,7 @@ export default function Contact() {
           {/* Left — context */}
           <div className="contact-left" ref={leftRef}>
             <p className="contact-desc">
-              Open to freelance and consulting projects — enterprise AI,
-              applied research, and full-stack builds.
-              Based in Kuala Lumpur. Usually respond within 24 hours.
+              Taking on select engagements in enterprise AI, applied research, and full-stack development — the kind that ships to production and holds up under real load. Based in Kuala Lumpur.
             </p>
 
             <div className="contact-info-list">
