@@ -149,4 +149,7 @@
     gap: 0.75rem;
     align-items: flex-start;
   }
+  .footer-top-btn {
+    display: none;
+  }
 }
