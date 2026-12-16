@@ -225,6 +225,7 @@
 
 .navbar__overlay-cta {
   font-family:    var(--font-mono, 'IBM Plex Mono', monospace);
+  font-style:     normal;
   font-size:      0.85rem;
   font-weight:    500;
   letter-spacing: 0.04em;
@@ -234,6 +235,8 @@
   border-radius:  9999px;
   text-decoration: none;
   transition:     background 0.25s ease, color 0.25s ease;
+  display:        inline-flex;
+  align-items:    center;
 }
 
 .navbar__overlay-cta:hover {
