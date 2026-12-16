@@ -270,7 +270,7 @@ const PROJECTS = [
     tags: ['Event Management', 'Leadership'],
     link: 'https://www.youtube.com/watch?v=5j1NwWzL1sg',
     doi: null,
-    liveUrl: 'https://www.youtube.com/watch?v=5j1NwWzL1sg',
+    liveUrl: null,
     image: `${process.env.PUBLIC_URL}/images/projects/google-talk.jpg`,
     badge: 'Volunteering',
   },
