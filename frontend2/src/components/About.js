@@ -196,12 +196,13 @@ export default function About() {
               GitHub ↗
             </a>
             <a
-              href="https://huggingface.co/ziq"
+              href="https://huggingface.co/Byron1001"
               target="_blank"
               rel="noopener noreferrer"
               className="about-link"
             >
-              🤗 HuggingFace ↗
+              <img src={`${process.env.PUBLIC_URL}/images/icons/huggingface_logo.svg`} width="16" height="16" alt="" aria-hidden="true" style={{objectFit:'contain'}} />
+              HuggingFace ↗
             </a>
             <a
               href="https://www.linkedin.com/in/neaw-aik-ka102802/overlay/1752095102654/single-media-viewer/?profileId=ACoAADjQUNgB6qId9_196SBo3niJZQnFKhJEbXY"

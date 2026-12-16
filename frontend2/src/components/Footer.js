@@ -13,7 +13,7 @@ const SOCIAL = [
   { label: 'LinkedIn',      href: 'https://www.linkedin.com/in/neaw-aik-ka102802/' },
   { label: 'GitHub',        href: 'https://github.com/Byron1001'                   },
   { label: 'ResearchGate',  href: 'https://www.researchgate.net/profile/Neaw-Aik-Ka' },
-  { label: 'HuggingFace',   href: 'https://huggingface.co/ziq'                     },
+  { label: 'HuggingFace',   href: 'https://huggingface.co/Byron1001'                 },
 ];
 
 export default function Footer() {
