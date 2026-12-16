@@ -75,7 +75,7 @@ function App() {
           },
         });
 
-        const numOpacity = window.innerWidth <= 768 ? 0.6 : 0.45;
+        const numOpacity = window.innerWidth <= 768 ? 0.8 : 0.6;
 
         if (numSplit) {
           tl.fromTo(numSplit.chars,
