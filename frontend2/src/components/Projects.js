@@ -70,7 +70,7 @@ const PROJECTS = [
       'Real-time iOS app that detects potential poachers from wildlife camera footage. Benchmarked 4 AI detection models including YOLOv8 and RT-DETR. Published at IEEE iCoMET 2026.',
     metric: 'IEEE iCoMET 2026',
     tags: ['Swift', 'CoreML', 'YOLOv8', 'PyTorch', 'iOS'],
-    link: 'https://github.com/Byron1001/AI-techniques',
+    link: 'https://github.com/JianHengHin0831/AI-techniques',
     doi: 'https://doi.org/10.1109/iCoMET69771.2026.11591850',
     liveUrl: null,
     image: null,
@@ -198,10 +198,10 @@ const PROJECTS = [
     badge: 'Published',
   },
 
-  // ── Experience ──────────────────────────────────────────────────
+  // ── Past Projects (websites only) ──────────────────────────────────────────────────
   {
     id: 'e00',
-    category: 'experience',
+    category: 'other',
     name: 'Voice-To-Text Scam Detection',
     year: '2024',
     description:
@@ -216,7 +216,7 @@ const PROJECTS = [
   },
   {
     id: 'e00b',
-    category: 'experience',
+    category: 'other',
     name: 'AB Testing Analysis',
     year: '2024',
     description:
@@ -231,7 +231,7 @@ const PROJECTS = [
   },
   {
     id: 'e00c',
-    category: 'experience',
+    category: 'other',
     name: 'Natural Scene Classification',
     year: '2024',
     description:
@@ -246,7 +246,7 @@ const PROJECTS = [
   },
   {
     id: 'e00d',
-    category: 'experience',
+    category: 'other',
     name: 'Wheat Head Detection',
     year: '2024',
     description:
@@ -261,7 +261,7 @@ const PROJECTS = [
   },
   {
     id: 'e00e',
-    category: 'experience',
+    category: 'other',
     name: 'Bank Loan Status Classification',
     year: '2024',
     description:
@@ -276,7 +276,7 @@ const PROJECTS = [
   },
   {
     id: 'e00f',
-    category: 'experience',
+    category: 'other',
     name: 'Stroke Prediction · R Shiny',
     year: '2023',
     description:
@@ -291,7 +291,7 @@ const PROJECTS = [
   },
   {
     id: 'e00g',
-    category: 'experience',
+    category: 'other',
     name: 'Stroke Data Analysis',
     year: '2024',
     description:
@@ -306,7 +306,7 @@ const PROJECTS = [
   },
   {
     id: 'e00h',
-    category: 'experience',
+    category: 'other',
     name: 'Framingham Heart Study Analysis',
     year: '2024',
     description:
@@ -321,7 +321,7 @@ const PROJECTS = [
   },
   {
     id: 'e00i',
-    category: 'experience',
+    category: 'other',
     name: 'Rental Property Management System',
     year: '2024',
     description:
@@ -336,7 +336,7 @@ const PROJECTS = [
   },
   {
     id: 'e00j',
-    category: 'experience',
+    category: 'other',
     name: 'Bike Sales Analysis',
     year: '2024',
     description:
@@ -350,6 +350,8 @@ const PROJECTS = [
     badge: 'Analysis',
   },
   {
+    id: 'e01',
+    category: 'experience',
     name: 'DietHub-NLP',
     year: '2024',
     description:
@@ -408,7 +410,7 @@ const PROJECTS = [
     badge: 'Live',
   },
 
-  // ── Other ───────────────────────────────────────────────────────
+  // ── Moved to Research & Publication ───────────────────────────────────────────────────────
   {
     id: 'o00',
     category: 'other',
